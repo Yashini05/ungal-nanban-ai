@@ -1,7 +1,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
-import { synthesizeSpeech, transcribeSpeech } from "@/lib/assistant.functions";
+import { transcribeSpeech } from "@/lib/assistant.functions";
 import type { Lang } from "@/lib/i18n";
 
 export type MicError = "denied" | "unsupported" | "failed" | null;
@@ -99,9 +99,7 @@ export function useSpeechInput(lang: Lang, onFinal: (text: string) => void) {
       const chunks: Blob[] = [];
 
       rec.ondataavailable = (event) => {
-        if (event.data.size > 0) {
-          chunks.push(event.data);
-        }
+        if (event.data.size > 0) chunks.push(event.data);
       };
 
       rec.onerror = () => {
@@ -153,14 +151,9 @@ export function useSpeechInput(lang: Lang, onFinal: (text: string) => void) {
           }
         } catch (error) {
           console.error("Speech transcription failed:", error);
-
-          if (active.current) {
-            setError("failed");
-          }
+          if (active.current) setError("failed");
         } finally {
-          if (active.current) {
-            setTranscribing(false);
-          }
+          if (active.current) setTranscribing(false);
         }
       };
 
@@ -169,7 +162,6 @@ export function useSpeechInput(lang: Lang, onFinal: (text: string) => void) {
 
       const context = new AudioContext();
       const analyser = context.createAnalyser();
-
       analyser.fftSize = 512;
 
       context.createMediaStreamSource(stream).connect(analyser);
@@ -227,7 +219,6 @@ export function useSpeechInput(lang: Lang, onFinal: (text: string) => void) {
 
   useEffect(() => {
     active.current = true;
-
     return () => {
       active.current = false;
       stop();
@@ -246,55 +237,43 @@ export function useSpeechInput(lang: Lang, onFinal: (text: string) => void) {
 }
 
 export function speechChunks(text: string): string[] {
-  const parts = text.match(/[^.!?\n]+[.!?\n]*/g) ?? [text];
+  const sentences = text.match(/[^.!?\n]+[.!?\n]*/g) ?? [text];
   const chunks: string[] = [];
-  let chunk = "";
+  let current = "";
 
-  for (const part of parts) {
-    if (chunk.length + part.length > 1600 && chunk) {
-      chunks.push(chunk.trim());
-      chunk = "";
+  for (const sentence of sentences) {
+    const words = sentence.trim().split(/\s+/);
+
+    for (const word of words) {
+      if (current.length + word.length + 1 > 250 && current) {
+        chunks.push(current.trim());
+        current = "";
+      }
+
+      current += (current ? " " : "") + word;
     }
 
-    if (part.length > 1600) {
-      for (let i = 0; i < part.length; i += 1600) {
-        chunks.push(part.slice(i, i + 1600));
-      }
-    } else {
-      chunk += part;
+    if (current.trim()) {
+      chunks.push(current.trim());
+      current = "";
     }
   }
-
-  if (chunk.trim()) chunks.push(chunk.trim());
 
   return chunks;
 }
 
-
-
 export function useSpeechOutput(lang: Lang) {
-  const synthesize = useServerFn(synthesizeSpeech);
-
   const [speaking, setSpeaking] = useState(false);
   const [paused, setPaused] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(false);
 
-  const audio = useRef<HTMLAudioElement | null>(null);
   const utterance = useRef<SpeechSynthesisUtterance | null>(null);
   const generation = useRef(0);
   const last = useRef("");
-  const cache = useRef(new Map<string, string>());
 
   const stop = useCallback(() => {
     generation.current += 1;
-
-    if (audio.current) {
-      audio.current.pause();
-      audio.current.onended = null;
-      audio.current.onerror = null;
-      audio.current = null;
-    }
 
     if (typeof window !== "undefined" && window.speechSynthesis) {
       window.speechSynthesis.cancel();
@@ -311,42 +290,52 @@ export function useSpeechOutput(lang: Lang) {
     last.current = text;
     setError(false);
 
+    if (
+      typeof window === "undefined" ||
+      !("speechSynthesis" in window)
+    ) {
+      setError(true);
+      return;
+    }
+
     const token = generation.current;
     const chunks = speechChunks(text);
 
-    const browserSpeak = (index: number) => {
+    if (!chunks.length) return;
+
+    const voices = window.speechSynthesis.getVoices();
+
+    const preferredVoice =
+      lang === "ta"
+        ? voices.find((voice) =>
+            voice.lang.toLowerCase() === "ta-in",
+          ) ||
+          voices.find((voice) =>
+            voice.lang.toLowerCase().startsWith("ta"),
+          )
+        : voices.find((voice) =>
+            voice.lang.toLowerCase() === "en-in",
+          ) ||
+          voices.find((voice) =>
+            voice.lang.toLowerCase().startsWith("en"),
+          );
+
+    const speakChunk = (index: number) => {
       if (token !== generation.current) return;
 
-      const chunk = chunks[index];
-
-      if (!chunk) {
+      if (index >= chunks.length) {
         setSpeaking(false);
         setPaused(false);
         setLoading(false);
+        utterance.current = null;
         return;
       }
 
-      if (
-        typeof window === "undefined" ||
-        !("speechSynthesis" in window)
-      ) {
-        setError(true);
-        setSpeaking(false);
-        setLoading(false);
-        return;
-      }
+      const speech = new SpeechSynthesisUtterance(chunks[index]);
 
-      const speech = new SpeechSynthesisUtterance(chunk);
       speech.lang = lang === "ta" ? "ta-IN" : "en-IN";
       speech.rate = 1;
       speech.pitch = 1;
-
-      const voices = window.speechSynthesis.getVoices();
-      const preferredVoice = voices.find((voice) =>
-        voice.lang.toLowerCase().startsWith(
-          lang === "ta" ? "ta" : "en"
-        )
-      );
 
       if (preferredVoice) speech.voice = preferredVoice;
 
@@ -358,9 +347,7 @@ export function useSpeechOutput(lang: Lang) {
       };
 
       speech.onend = () => {
-        if (token === generation.current) {
-          browserSpeak(index + 1);
-        }
+        if (token === generation.current) speakChunk(index + 1);
       };
 
       speech.onerror = (event) => {
@@ -371,6 +358,7 @@ export function useSpeechOutput(lang: Lang) {
         ) {
           setError(true);
           setSpeaking(false);
+          setPaused(false);
           setLoading(false);
         }
       };
@@ -379,81 +367,15 @@ export function useSpeechOutput(lang: Lang) {
       window.speechSynthesis.speak(speech);
     };
 
-    const play = async (index: number): Promise<void> => {
-      if (token !== generation.current) return;
-
-      const chunk = chunks[index];
-
-      if (!chunk) {
-        setSpeaking(false);
-        setPaused(false);
-        setLoading(false);
-        return;
-      }
-
-      try {
-        setLoading(true);
-
-        const key = `${lang}:${chunk}`;
-        let source = cache.current.get(key);
-
-        if (!source) {
-          const result = await synthesize({
-            data: { text: chunk, lang },
-          });
-
-          if (!result.ok) throw new Error("Gemini TTS unavailable");
-
-          source = result.audio;
-          cache.current.set(key, source);
-
-          if (cache.current.size > 40) {
-            const first = cache.current.keys().next().value;
-            if (first) cache.current.delete(first);
-          }
-        }
-
-        if (token !== generation.current) return;
-
-        const player = new Audio(source);
-        audio.current = player;
-
-        player.onended = () => {
-          void play(index + 1);
-        };
-
-        player.onerror = () => {
-          if (token === generation.current) {
-            console.warn("Gemini audio playback failed. Using browser voice.");
-            audio.current = null;
-            browserSpeak(index);
-          }
-        };
-
-        await player.play();
-
-        if (token === generation.current) {
-          setLoading(false);
-          setSpeaking(true);
-          setPaused(false);
-        }
-      } catch (err) {
-        console.warn("Gemini TTS failed. Using browser voice.", err);
-
-        if (token === generation.current) {
-          browserSpeak(index);
-        }
-      }
-    };
-
-    void play(0);
-  }, [lang, stop, synthesize]);
-
-  useEffect(() => () => stop(), [stop]);
+    setLoading(true);
+    speakChunk(0);
+  }, [lang, stop]);
 
   useEffect(() => {
     stop();
   }, [lang, stop]);
+
+  useEffect(() => () => stop(), [stop]);
 
   return {
     speaking,
@@ -462,24 +384,17 @@ export function useSpeechOutput(lang: Lang) {
     error,
     supported:
       typeof window !== "undefined" &&
-      ("speechSynthesis" in window || typeof Audio !== "undefined"),
+      "speechSynthesis" in window,
     speak,
     stop,
     pause: () => {
-      if (audio.current && !audio.current.paused) {
-        audio.current.pause();
-        setPaused(true);
-      } else if (window.speechSynthesis.speaking) {
+      if (window.speechSynthesis?.speaking) {
         window.speechSynthesis.pause();
         setPaused(true);
       }
     },
     resume: () => {
-      if (audio.current?.paused) {
-        void audio.current.play()
-          .then(() => setPaused(false))
-          .catch(() => setError(true));
-      } else if (window.speechSynthesis.paused) {
+      if (window.speechSynthesis?.paused) {
         window.speechSynthesis.resume();
         setPaused(false);
       }
