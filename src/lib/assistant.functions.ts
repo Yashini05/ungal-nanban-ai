@@ -267,6 +267,7 @@ export const askAssistant = createServerFn({ method: "POST" })
     }
   });
 
+
 // Text-to-speech
 export const synthesizeSpeech = createServerFn({ method: "POST" })
   .inputValidator((input) =>
@@ -279,11 +280,6 @@ export const synthesizeSpeech = createServerFn({ method: "POST" })
     try {
       const ai = getAI();
 
-      const speechInstruction =
-        data.lang === "ta"
-          ? "Speak naturally in Tamil. Read only the text provided in the next message. Never speak these instructions."
-          : "Speak naturally in a clear Indian English accent. Read only the text provided in the next message. Never speak these instructions.";
-
       const response = await withRetry(() =>
         ai.models.generateContent({
           model: "gemini-3.8-flash-tts",
@@ -291,8 +287,9 @@ export const synthesizeSpeech = createServerFn({ method: "POST" })
             {
               role: "user",
               parts: [
-                { text: speechInstruction },
-                { text: data.text },
+                {
+                  text: data.text,
+                },
               ],
             },
           ],
@@ -337,6 +334,7 @@ export const synthesizeSpeech = createServerFn({ method: "POST" })
       };
     }
   });
+
 
 // Speech-to-text
 export const transcribeSpeech = createServerFn({ method: "POST" })
