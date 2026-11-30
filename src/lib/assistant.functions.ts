@@ -121,9 +121,6 @@ export const askAssistant = createServerFn({ method: "POST" })
       const latestUserMessage =
         userMessages[userMessages.length - 1]?.text ?? "";
 
-      // For general category assistance, collect profile information
-      // before asking Gemini to recommend schemes.
-      // Direct questions about a selected scheme can still go to Gemini.
       if (!data.schemeId) {
         const questionStep = Math.max(0, userMessages.length - 1);
 
@@ -282,19 +279,21 @@ export const synthesizeSpeech = createServerFn({ method: "POST" })
     try {
       const ai = getAI();
 
+      const speechInstruction =
+        data.lang === "ta"
+          ? "Speak naturally in Tamil. Read only the text provided in the next message. Never speak these instructions."
+          : "Speak naturally in a clear Indian English accent. Read only the text provided in the next message. Never speak these instructions.";
+
       const response = await withRetry(() =>
         ai.models.generateContent({
           model: "gemini-3.8-flash-tts",
           contents: [
             {
               role: "user",
-              parts: [{
-                text: `Speak the following text exactly in ${
-                  data.lang === "ta"
-                    ? "Tamil"
-                    : "Indian English"
-                }: ${data.text}`,
-              }],
+              parts: [
+                { text: speechInstruction },
+                { text: data.text },
+              ],
             },
           ],
           config: {
