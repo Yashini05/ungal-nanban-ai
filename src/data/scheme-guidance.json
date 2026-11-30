@@ -1,0 +1,1426 @@
+[
+  {
+    "id": "nsp",
+    "category": "students",
+    "name": {
+      "en": "National Scholarship Portal (NSP)",
+      "ta": "தேசிய உதவித்தொகை இணையதளம் (NSP)"
+    },
+    "department": {
+      "en": "Government of India (various ministries)",
+      "ta": "இந்திய அரசு (பல்வேறு அமைச்சகங்கள்)"
+    },
+    "keywords": "scholarship student education college school padippu kalvi uthavithogai உதவித்தொகை கல்வி மாணவர் படிப்பு",
+    "purpose": {
+      "en": "One portal to apply for many central government scholarships.",
+      "ta": "பல மத்திய அரசு உதவித்தொகைகளுக்கு ஒரே இணையதளத்தில் விண்ணப்பிக்கலாம்."
+    },
+    "benefits": {
+      "en": [
+        "Access to scholarship applications and fresh/renewal status",
+        "Each scholarship sets its own payment amount; there is no single NSP benefit"
+      ],
+      "ta": [
+        "உதவித்தொகை விண்ணப்பங்கள் மற்றும் புதிய/புதுப்பிப்பு நிலையை அணுகலாம்",
+        "ஒவ்வொரு உதவித்தொகைக்கும் தனித் தொகை; NSP-க்கு ஒரே பொதுத் தொகை இல்லை"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Choose a specific scholarship under “Schemes on NSP” and read its eligibility",
+        "Course, institution, income, community and merit conditions vary by scholarship"
+      ],
+      "ta": [
+        "“Schemes on NSP” பகுதியில் குறிப்பிட்ட உதவித்தொகையின் தகுதியைப் படிக்கவும்",
+        "படிப்பு, நிறுவனம், வருமானம், சமூகப் பிரிவு, மதிப்பெண் விதிகள் திட்டத்துக்கு ஏற்ப மாறும்"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "OTR registration is not scholarship approval",
+        "Fresh and renewal applications have different timelines; institute verification is not a student deadline"
+      ],
+      "ta": [
+        "OTR பதிவு உதவித்தொகை ஒப்புதல் அல்ல",
+        "புதிய மற்றும் புதுப்பிப்பு விண்ணப்பங்களின் தேதிகள் வேறு; நிறுவனச் சரிபார்ப்பு தேதி மாணவர் விண்ணப்ப தேதி அல்ல"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "For OTR: Aadhaar or Aadhaar Enrolment ID, as stated on NSP",
+        "For the chosen scholarship: read its document list before collecting income/community/education certificates; there is no universal upload checklist"
+      ],
+      "ta": [
+        "OTR-க்கு: NSP கூறும் ஆதார் அல்லது ஆதார் பதிவு அடையாளம்",
+        "குறிப்பிட்ட உதவித்தொகையின் ஆவணப் பட்டியலைப் படித்த பின்னர் வருமானம்/சமூகம்/கல்விச் சான்றுகளைத் தயாரிக்கவும்; அனைத்துக்கும் ஒரே பட்டியல் இல்லை"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Open NSP and select Students. Open “Schemes on NSP” to compare the specific scholarship’s rules and student closing date.",
+        "Use OTR → Login to complete One Time Registration. Follow the official authentication instructions; enter private details only on NSP.",
+        "Under “Apply For Scholarship”, sign in using OTR ID and password. Select fresh or renewal as appropriate for your academic year.",
+        "Fill the chosen scholarship form, follow its upload requirements, review the details and submit on NSP. Keep the application reference.",
+        "Use the same scholarship login to check fresh/renewal status. Respond to corrections requested by the institution or department."
+      ],
+      "ta": [
+        "NSP-இல் Students தேர்வு செய்யவும். “Schemes on NSP” பகுதியில் திட்ட விதிகள் மற்றும் மாணவர் கடைசி தேதியைப் பார்க்கவும்.",
+        "OTR → Login மூலம் ஒருமுறைப் பதிவை முடிக்கவும். அதிகாரப்பூர்வ அடையாளச் சரிபார்ப்பு வழிமுறைகளைப் பின்பற்றவும்; தனிப்பட்ட விவரங்களை NSP-இல் மட்டும் உள்ளிடவும்.",
+        "“Apply For Scholarship” பகுதியில் OTR ID, கடவுச்சொல்லுடன் நுழையவும். கல்வியாண்டுக்கு ஏற்ப புதிய அல்லது புதுப்பிப்பு விண்ணப்பத்தைத் தேர்வு செய்யவும்.",
+        "திட்டப் படிவத்தை நிரப்பி, கேட்ட ஆவணங்களைப் பதிவேற்றி, சரிபார்த்துச் சமர்ப்பிக்கவும். விண்ணப்பக் குறிப்பைச் சேமிக்கவும்.",
+        "அதே உள்நுழைவு மூலம் நிலையைப் பார்க்கவும். நிறுவனம் அல்லது துறை கேட்கும் திருத்தங்களைச் செய்யவும்."
+      ]
+    },
+    "overview": {
+      "en": "NSP is an application portal, not one scholarship. It brings together scholarships with different course, income, community and institution rules. Selecting NSP alone does not establish eligibility.",
+      "ta": "NSP ஒரு விண்ணப்ப இணையதளம்; தனி உதவித்தொகை அல்ல. படிப்பு, வருமானம், சமூகப் பிரிவு, கல்வி நிறுவனம் சார்ந்த வெவ்வேறு விதிகளுள்ள உதவித்தொகைகள் இதில் உள்ளன. NSP தேர்வு மட்டும் தகுதியை உறுதி செய்யாது."
+    },
+    "whoShouldApply": {
+      "en": "Choose a specific scholarship under “Schemes on NSP” and read its eligibility Course, institution, income, community and merit conditions vary by scholarship",
+      "ta": "“Schemes on NSP” பகுதியில் குறிப்பிட்ட உதவித்தொகையின் தகுதியைப் படிக்கவும் படிப்பு, நிறுவனம், வருமானம், சமூகப் பிரிவு, மதிப்பெண் விதிகள் திட்டத்துக்கு ஏற்ப மாறும்"
+    },
+    "online": {
+      "en": "Open NSP and select Students. Open “Schemes on NSP” to compare the specific scholarship’s rules and student closing date. OTR and scholarship application use separate login links on the Students page.",
+      "ta": "NSP-இல் Students தேர்வு செய்யவும். “Schemes on NSP” பகுதியில் திட்ட விதிகள் மற்றும் மாணவர் கடைசி தேதியைப் பார்க்கவும். OTR மற்றும் உதவித்தொகைக்கு Students பக்கத்தில் தனித்தனி உள்நுழைவு இணைப்புகள் உள்ளன."
+    },
+    "offline": {
+      "en": "NSP confirms services at Common Service Centres, including OTR and application filing. The displayed combined service charge is ₹30 inclusive of taxes. Take the chosen scholarship checklist and request a receipt.",
+      "ta": "NSP, பொதுச் சேவை மையங்களில் OTR மற்றும் விண்ணப்பச் சேவையை உறுதி செய்கிறது. குறிப்பிடப்பட்ட முழுச் சேவைக் கட்டணம் வரி உட்பட ₹30. திட்ட ஆவணப் பட்டியலுடன் சென்று ரசீது பெறவும்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "Use “Apply For Scholarship” login for AY 2024–25 onwards to fill and check fresh/renewal status. Older years have a separate status link; do not confuse payment status with approval.",
+      "ta": "2024–25 முதல் கல்வியாண்டுகளின் புதிய/புதுப்பிப்பு நிலையை “Apply For Scholarship” உள்நுழைவில் பார்க்கவும். பழைய ஆண்டுகளுக்குத் தனி இணைப்பு உள்ளது; பண நிலையை ஒப்புதலாகக் கருத வேண்டாம்."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "deadline": {
+      "kind": "scheme-specific",
+      "text": {
+        "en": "Deadlines vary by scholarship. NSP’s checked announcement gives 30 November 2026 for PM-USP CSSS fresh student applications only; this is not the deadline for every NSP scholarship. Open “Schemes on NSP” for your scheme and academic year.",
+        "ta": "கடைசி நாள் உதவித்தொகைக்கு ஏற்ப மாறும். படிக்கப்பட்ட NSP அறிவிப்பில் PM-USP CSSS புதிய மாணவர் விண்ணப்பங்களுக்கு மட்டும் 30 நவம்பர் 2026 குறிப்பிடப்பட்டுள்ளது; இது அனைத்து NSP திட்டங்களின் கடைசி நாள் அல்ல. உங்கள் திட்டம் மற்றும் கல்வியாண்டை “Schemes on NSP” பகுதியில் பார்க்கவும்."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://scholarships.gov.in/",
+      "sourceTitle": {
+        "en": "National Scholarship Portal",
+        "ta": "National Scholarship Portal"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://scholarships.gov.in/",
+    "sourceExcerpt": "NSP : National Scholarship Portal\n\n![Vani](https://vani-hyd.nic.in/NspBot/images/vani-gif.gif)\n\n#### VANI - Virtual Assistance By NIC\n\nNote: Do not enter any personal information like Name, Phone Number, Aadhaar Number, Account Number, Password, PIN, OTP etc. in Chatbot.\n\nI am still learning.Please forgive me if you find\nany answer to be inappropriate.\n\n![Vani](https://vani-hyd.nic.in/NspBot/images/vani-gif.gif)\n\n##### ![](https://scholarships.gov.in/public/assets2425/images/icons/acces.svg) Accessibility  Controls\n\nReset FilterResize Text\n\nDark Contrast\n\nLight Contrast\n\nInvert\n\nSaturation\n\nText Size Increase\n\nText Size Decrease\n\nHighlight Links\n\nUnhighlight Links\n\nHide Images\n\nShow Images\n\nDefault Cursor\n\nIncreased Cursor Size\n\n![Ministry of Minority Affairs](https://scholarships.gov.in/public/assets2425/images/banner/banner3.png)\n\n![Ministry of Minority Affairs](https://scholarships.gov.in/public/assets2425/images/banner/Banner4.png)\n\n![Ministry of Minority Affairs](https://scholarships.gov.in/public/assets2425/images/banner/banner5.png)\n\nPreviousNext\n\n[![](https://scholarships.gov.in/public/assets2425/images/icons/student-white.svg)\\\\\n**Students**](https://scholarships.gov.in/Students)\n\n[![](https://scholarships.gov.in/public/assets2425/images/icons/instittute-white.svg)\\\\\n**Institutions**](https://scholarships.gov.in/Institute)\n\n[![](https://scholarships.gov.in/public/assets2425/images/icons/officer-white.svg)\\\\\n**Officers**](https://scholarships.gov.in/Officers)\n\n[![](https://scholarships.gov.in/public/assets2425/images/icons/public-white.svg)\\\\\n**Public**](https://scholarships.gov.in/Public)\n\n[![](https://scholarships.gov.in/public/assets2425/images/icons/student-white.svg)\\\\\n**Fellowship**](https://scholarships.gov.in/Fellowship)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/Announcements-color.svg)\n\n#### Announcements\n\nThe PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications. Last date to submit applications by student is 30-11-2026.\n\n\nThe PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications. Students who do not belong to Rajasthan, Keralam and Karnataka can submit their applications. Students from these three states (Rajasthan, Keralam and Karnataka) need to wait for some time more.\n\n\n\nAll disabled students must first login in the UDID portal and provide consent to share their UDID details and then submit application in NSP. Otherwise, they will not be able to submit their application.\n\n\n\nRenewal applications for the \"PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)\" and \"PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)\" is currently open in NSP. Closing dates for student application is 31-10-2026 and closing date for institute verification is : 15-11-2026 and closing date for L2 verification is : 30/11/2026\n\n\n\nThe Portal is open for Academic year 2026-27 from 1'st June 2026 onwards.\n\n\nStudents may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria.\n\n\nNPCI has launched Bharat Aadhaar Seeding Enabler (BASE) platform to facilitate Aadhaar Seeding and De-seeding\nactivities in self-service mode for Direct Benefit Transfer(DBT)\nby enabling the citizens to carry out certain activities in digital mode. For more details\n[click here](https://scholarships.gov.in/public/schemeGuidelines/npci_base.pdf)\n\nNSP services are now available at Common Service Centres (CSCs). Students can avail the scholarship related services by visiting the nearby CSCs. The total charges for the entire activity per candidate (including generation of Reference number, biometric -authentication, generation of One-Time Registration (OTR) number, and filing of complete application form of the candidate) is fixed at Rs 30.00 (inclusive of all applicable taxes, etc.)\n\nTo locate the nearest CSC please visit the link: [https://locator.csccloud.in/](https://locator.csccloud.in/)\n\nDear Student , if you are getting error 904 while doing face authentication, kindly update UIDAI AadhaarFACERD App from PlayStore.\n\n\nIt has been observed in some cases that student’s / parent’s / legal guardian’s face authentication for generation of OTR is getting failed as they (Aadhaar Holder) have locked the biometrics for authentication in their Aadhaar. In such cases students / parents / legal guardians are advised to check their Biometric Lock / Unlock status by using mAadhaar mobile app or My Aadhaar web portal.\nBefore proceeding for face authentication through NSP OTR app, kindly ensure that the Biometric Lock / Unlock status should be as “Unlocked” for authentication in Aadhaar.\n\nTo lock or unlock the Biometric in Aadhaar, please click on the “Lock/Unlock Aadhaar” option on myAdhaar web portal(please refer to the link:\n[https://uidai.gov.in/en/contact-support/have-any-question/1012-english-uk/faqs/aadhaar-online-services/aadhaar-lock-unlock.html](https://uidai.gov.in/en/contact-support/have-any-question/1012-english-uk/faqs/aadhaar-online-services/aadhaar-lock-unlock.html)).\nFor assistance, [please watch the video](https://www.youtube.com/watch?v=HmrbM76RJIo%5d).\n\n\n\nThe Portal is open for One Time Registration(OTR) for students. [Apply now](https://scholarships.gov.in/otrapplication/#/login-page)\n\nOne Time Registration (OTR) is a unique number allotted to the student\nand is applicable for entire academic career on National Scholarship Portal.\n\n\nOTR is required to apply for the scholarships on National Scholarship Portal from AY 2024-25.\n\n\nOTR can be generated using Aadhaar/Aadhaar Enrollment number(EID)\n\n\nNSP OTR App is available on Google Play Store. [![](https://scholarships.gov.in/public/assets2425/images/icons/google-plays.png)](https://play.google.com/store/apps/details?id=in.gov.scholarships.nspotr&pli=1)\n\n[View more](https://scholarships.gov.in/ViewMoreAnnouncement)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/scor1.svg)\n\n#### Get your OTR\n\nOne Time Registration (OTR) is a unique 14-digit number issued\nbased on the Aadhaar/Aadhaar Enrolment ID (EID) and is applicable for the entire academic career of the student.\n\n\nOTR simplifies the scholarship application process, thereby eliminating the need of registration in each academic year.\n\n\nOTR is required to apply for scholarship on National Scholarship Portal.\n\n\n[Apply now!](https://scholarships.gov.in/otrapplication/#/login-page)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/meity.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/logo_nic.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/mygov.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/DBT.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/indiagov.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/di.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/Umang_logo.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/meity.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/logo_nic.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/mygov.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/DBT.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/indiagov.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/di.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/Umang_logo.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/meity.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/logo_nic.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/mygov.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/DBT.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/indiagov.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/di.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/Umang_logo.png)\n\n## Rate this translation\n\nDo you like to give feedback\n\nSubmit\ned to the candidate for the entire academic career and can be generated through [National Scholarship Portal OTR Registration](https://scholarships.gov.in/otrapplication/#/login-page).\n\n\n\n[View all](https://scholarships.gov.in/student-announcements)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/scor1.svg)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/NSPQR.png)\n\n#### OTR\n\nOne Time Registration (OTR) is a unique 14-digit number issued based on the Aadhaar/Aadhaar Enrolment ID (EID) and is applicable for the entire academic career of the student.\n\n\nOTR is required to apply for scholarship on National Scholarship Portal.\n\n\n[Login](https://scholarships.gov.in/otrapplication/#/login-page)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/Login.svg)\n\n#### Apply For Scholarship\n\nLogin with your OTR ID and PASSWORD to fill and check status of your Fresh and Renewal Scholarship application from AY 2024-25 onwards.\n\n\n\n[Login](https://scholarships.gov.in/ApplicationForm/)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/Login.svg)\n\n#### Schemes on NSP\n\n**List of scholarship schemes with specification,FAQ and scheme opening and closing timeline.**\n\n[Schemes on NSP](https://scholarships.gov.in/All-Scholarships)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/Login.svg)\n\n#### Scholarship Eligibility\n\n**Know your eligibility for different scholarship schemes available on National Scholarship Portal.**\n\n[View](https://scholarships.gov.in/scholarshipEligibility)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/Login.svg)\n\n#### Application Status\n\n**For Academic Year 2022-23 and 2023-24.**\n\n[Login](https://scholarships.gov.in/payl/loginPage.action)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/TrackYourPayment.svg)\n\n#### Track Your Payment\n\nTrack your scholarship disbursement status on PFMS portal\n\n\n[Track Your Payment](https://pfms.nic.in/SitePages/KnowYourPayment_Dw_NewNew.aspx)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/AadhaarSevaKendra.svg)\n\n#### Aadhaar Seva Kendra   (Geo-visualization)\n\nKnow the Aadhaar Seva Kendra nearest to your location.\n\n\n\n[Aadhaar Seva Kendra](https://bhuvan.nrsc.gov.in/aadhaar/)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/AadhaarSeeding.svg)\n\n#### Aadhaar Seeding\n\nCheck your bank account seeding status with Aadhaar.\n\n\n[Check Bank Account(Aadhaar Linked)](https://myaadhaar.uidai.gov.in/)\n\n[How to seed Aadhaar with the Bank Account](https://youtu.be/gjPkUF23UTg?si=8Y5qJofbSLeGVG4m)\n\n![](https://scholarships.gov.in/public/assets2425/images/icons/Login.svg)\n\n#### Check UDID details  (For Disabled Applicants)\n\nCheck UDID details at Swavlamban Portal\n\n\n[UDID details](https://www.swavlambancard.gov.in/login)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/meity.png)\n\n![](https://scholarships.gov.in/public/assets2425/images/footer-logos/logo_nic.png)\n\n![](https://scho"
+  },
+  {
+    "id": "pudhumai-penn",
+    "category": "students",
+    "name": {
+      "en": "Pudhumai Penn Scheme (Tamil Nadu)",
+      "ta": "புதுமைப் பெண் திட்டம் (தமிழ்நாடு)"
+    },
+    "department": {
+      "en": "Social Welfare Department, Government of Tamil Nadu",
+      "ta": "சமூக நலத் துறை, தமிழ்நாடு அரசு"
+    },
+    "keywords": "girl student women college pudhumai penn ponnu padippu மாணவி பெண் புதுமைப் கல்லூரி",
+    "purpose": {
+      "en": "Support girls from government schools entering higher education.",
+      "ta": "அரசுப் பள்ளிகளில் படித்து உயர்கல்வியில் சேரும் மாணவிகளுக்கு ஆதரவு."
+    },
+    "benefits": {
+      "en": [
+        "₹1,000 per month, as described on the DoTE scheme page"
+      ],
+      "ta": [
+        "DoTE திட்டப் பக்கத்தில் கூறியபடி மாதம் ₹1,000"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "The checked DoTE page describes girls from government schools enrolled in higher education",
+        "Complete current eligibility, including any extensions to other school types, must be confirmed with the department"
+      ],
+      "ta": [
+        "படிக்கப்பட்ட DoTE பக்கம் அரசுப் பள்ளிகளில் படித்து உயர்கல்வியில் சேர்ந்த மாணவிகளைக் குறிப்பிடுகிறது",
+        "பிற பள்ளி வகைகளுக்கான விரிவாக்கம் உட்பட முழு தற்போதைய தகுதியைத் துறையிடம் உறுதி செய்யவும்"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "The available page is not an application portal and does not document the full exclusions"
+      ],
+      "ta": [
+        "கிடைக்கும் பக்கம் விண்ணப்பத் தளம் அல்ல; முழுத் தகுதியின்மை விதிகளை விவரிக்கவில்லை"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "This official source does not publish this information. Ask the scheme department before applying."
+      ],
+      "ta": [
+        "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Read the DoTE information page to understand the stated benefit.",
+        "Ask your college’s scholarship office to confirm the current school-history criteria and the authorised enrolment route.",
+        "Request the official document checklist, application dates and acknowledgement procedure before submitting anything. The checked page does not confirm self-registration or online tracking."
+      ],
+      "ta": [
+        "DoTE தகவல் பக்கத்தில் குறிப்பிடப்பட்ட நன்மையைப் படிக்கவும்.",
+        "தற்போதைய பள்ளிப் படிப்பு விதிகள் மற்றும் அங்கீகரிக்கப்பட்ட பதிவுமுறையை உங்கள் கல்லூரி உதவித்தொகை அலுவலகத்தில் கேட்கவும்.",
+        "சமர்ப்பிக்கும் முன் அதிகாரப்பூர்வ ஆவணப் பட்டியல், தேதிகள், ரசீது முறையைப் பெறவும். இந்தப் பக்கம் சுயப் பதிவு அல்லது ஆன்லைன் நிலை வசதியை உறுதி செய்யவில்லை."
+      ]
+    },
+    "overview": {
+      "en": "Tamil Nadu’s DoTE describes this scheme as support for girls from government schools entering higher education, helping them complete college and improve career opportunities. The checked page does not set out the complete current school-history rules.",
+      "ta": "தமிழ்நாடு DoTE, அரசுப் பள்ளிகளில் படித்து உயர்கல்வியில் சேரும் மாணவிகளுக்கு கல்லூரியை முடிக்கவும் வேலை வாய்ப்பை மேம்படுத்தவும் உதவும் திட்டமாக இதைக் கூறுகிறது. முழுமையான தற்போதைய பள்ளிப் படிப்பு விதிகள் இந்தப் பக்கத்தில் இல்லை."
+    },
+    "whoShouldApply": {
+      "en": "The checked DoTE page describes girls from government schools enrolled in higher education Complete current eligibility, including any extensions to other school types, must be confirmed with the department",
+      "ta": "படிக்கப்பட்ட DoTE பக்கம் அரசுப் பள்ளிகளில் படித்து உயர்கல்வியில் சேர்ந்த மாணவிகளைக் குறிப்பிடுகிறது பிற பள்ளி வகைகளுக்கான விரிவாக்கம் உட்பட முழு தற்போதைய தகுதியைத் துறையிடம் உறுதி செய்யவும்"
+    },
+    "online": {
+      "en": "Official website link could not be verified for the original application portal. Use the verified DoTE information page and ask the college for the current authorised application route; do not use an unconfirmed replacement portal.",
+      "ta": "அசல் விண்ணப்பத் தளத்தின் அதிகாரப்பூர்வ இணைப்பை உறுதி செய்ய முடியவில்லை. உறுதி செய்யப்பட்ட DoTE தகவல் பக்கத்தைப் பயன்படுத்தி தற்போதைய விண்ணப்ப முறையைக் கல்லூரியில் கேட்கவும்; உறுதியற்ற மாற்றுத் தளத்தைப் பயன்படுத்த வேண்டாம்."
+    },
+    "offline": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "deadline": {
+      "kind": "unavailable",
+      "text": {
+        "en": "Deadline information currently unavailable.",
+        "ta": "கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://dte.tn.gov.in/pudhumai-penn-schemes",
+      "sourceTitle": {
+        "en": "Tamil Nadu Directorate of Technical Education",
+        "ta": "Tamil Nadu Directorate of Technical Education"
+      },
+      "note": {
+        "en": "The original Pudhumai Penn application portal could not be reached during this check. This working DoTE page verifies the benefit, but is an information page, not an application form.",
+        "ta": "இந்தச் சரிபார்ப்பில் புதுமைப் பெண் விண்ணப்பத் தளத்தை அணுக முடியவில்லை. இந்த DoTE பக்கம் நன்மையை உறுதி செய்கிறது; இது தகவல் பக்கம், விண்ணப்பப் படிவம் அல்ல."
+      }
+    },
+    "url": "https://dte.tn.gov.in/pudhumai-penn-schemes",
+    "sourceExcerpt": "Pudhumai Penn schemes - Engineering, polytechnic\n\nThis scheme provides **Rs. 1,000 per month** to girls from government schools who enroll in higher education.\n\n\n- Empowers young women by encouraging them to complete college, reducing early marriages and workforce dropout.\n- Increases female participation in higher education, improving career opportunities.\n\n**Beneficiaries - Pudhumai Penn Scheme**\n\n| Category | 2025-26 |\n| --- | --- |\n| Engineering Students Benefited | 56,971 |\n| Polytechnic Students Benefited | 7,802 |"
+  },
+  {
+    "id": "ppf",
+    "category": "investment",
+    "name": {
+      "en": "Public Provident Fund (PPF)",
+      "ta": "பொது வருங்கால வைப்பு நிதி (PPF)"
+    },
+    "department": {
+      "en": "National Savings Institute, Ministry of Finance",
+      "ta": "தேசிய சேமிப்பு நிறுவனம், நிதி அமைச்சகம்"
+    },
+    "keywords": "ppf savings investment provident semippu mudhaleedu சேமிப்பு முதலீடு வைப்பு",
+    "purpose": {
+      "en": "Long-term, government-backed savings account.",
+      "ta": "நீண்டகால அரசு ஆதரவு சேமிப்புக் கணக்கு."
+    },
+    "benefits": {
+      "en": [
+        "Annual deposits ₹500–₹1,50,000; the maximum includes own and minor accounts under the 2019 rules",
+        "Interest is government-set; no current quarterly rate has been checked"
+      ],
+      "ta": [
+        "ஆண்டுவைப்பு ₹500–₹1,50,000; 2019 விதிகளின்படி சொந்த மற்றும் சிறுவர் கணக்கு வைப்புகள் சேர்த்தே உச்சவரம்பு",
+        "வட்டியை அரசு நிர்ணயிக்கிறது; தற்போதைய காலாண்டு விகிதம் சரிபார்க்கப்படவில்லை"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "An individual may apply in Form-1; a guardian may open a permitted minor account",
+        "No joint account under the published PPF rules; account-office KYC and General Rules also apply"
+      ],
+      "ta": [
+        "தனிநபர் Form-1-இல் விண்ணப்பிக்கலாம்; பாதுகாவலர் அனுமதிக்கப்பட்ட சிறுவர் கணக்கைத் தொடங்கலாம்",
+        "PPF விதிகளின்படி கூட்டுக் கணக்கு இல்லை; கணக்கு அலுவலக KYC மற்றும் பொதுவிதிகளும் பொருந்தும்"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Maturity: fifteen years from the end of the financial year in which the account opened",
+        "Partial withdrawal and loans are conditional; this is not an emergency-access savings account"
+      ],
+      "ta": [
+        "கணக்கைத் தொடங்கிய நிதியாண்டின் முடிவிலிருந்து பதினைந்து ஆண்டுகளில் முதிர்வு",
+        "பகுதி எடுப்பு, கடனுக்கு நிபந்தனைகள் உள்ளன; அவசரத் தேவைக்கு உடனே எடுக்கும் கணக்கு அல்ல"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "PPF Form-1 (published in the official rules)",
+        "Request the current identity/address/KYC checklist from the account office; the checked scheme page does not give a complete KYC checklist"
+      ],
+      "ta": [
+        "அதிகாரப்பூர்வ விதிகளில் உள்ள PPF Form-1",
+        "அடையாளம்/முகவரி/KYC பட்டியலைக் கணக்கு அலுவலகத்தில் பெறவும்; படிக்கப்பட்ட திட்டப் பக்கத்தில் முழு KYC பட்டியல் இல்லை"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Open the account at a Post Office or authorised bank. Request the scheme’s account-opening form and current KYC checklist. Fill it, take the required originals/copies and first deposit, and obtain the account reference/passbook after acceptance.",
+        "Use the official “Scheme Forms” link for the correct form. The office verifies identity and eligibility before opening the account.",
+        "Keep the acknowledgement and plan annual deposits within the scheme limits. Ask the office about withdrawal/closure rules before committing money."
+      ],
+      "ta": [
+        "அஞ்சலகம் அல்லது அங்கீகரிக்கப்பட்ட வங்கியில் கணக்கைத் தொடங்கலாம். திட்டக் கணக்குத் தொடக்கப் படிவம், தற்போதைய KYC பட்டியலைக் கேளுங்கள். படிவம், கேட்ட அசல்/நகல் ஆவணங்கள், முதல் வைப்புடன் சென்று, ஏற்றுக்கொண்டதும் கணக்குக் குறிப்பு/புத்தகத்தைப் பெறவும்.",
+        "சரியான படிவத்துக்கு அதிகாரப்பூர்வ “Scheme Forms” இணைப்பைப் பயன்படுத்தவும். கணக்கைத் தொடங்கும் முன் அலுவலகம் அடையாளம், தகுதியைச் சரிபார்க்கும்.",
+        "ரசீதைச் சேமித்து ஆண்டுவைப்பு வரம்புக்குள் திட்டமிடவும். பணத்தை வைப்பதற்கு முன் பணம் எடுப்பு/மூடல் விதிகளைக் கேளுங்கள்."
+      ]
+    },
+    "overview": {
+      "en": "Long-term, government-backed savings account.",
+      "ta": "நீண்டகால அரசு ஆதரவு சேமிப்புக் கணக்கு."
+    },
+    "whoShouldApply": {
+      "en": "An individual may apply in Form-1; a guardian may open a permitted minor account No joint account under the published PPF rules; account-office KYC and General Rules also apply",
+      "ta": "தனிநபர் Form-1-இல் விண்ணப்பிக்கலாம்; பாதுகாவலர் அனுமதிக்கப்பட்ட சிறுவர் கணக்கைத் தொடங்கலாம் PPF விதிகளின்படி கூட்டுக் கணக்கு இல்லை; கணக்கு அலுவலக KYC மற்றும் பொதுவிதிகளும் பொருந்தும்"
+    },
+    "online": {
+      "en": "The NSI source publishes scheme rules and forms; it is not an account-opening application. Online opening, if offered, depends on the chosen authorised bank or Post Office service. A universal online route is not confirmed.",
+      "ta": "NSI ஆதாரம் திட்ட விதிகள், படிவங்களை வெளியிடுகிறது; கணக்குத் தொடக்க விண்ணப்பம் அல்ல. ஆன்லைன் தொடக்கம் தேர்ந்தெடுத்த அங்கீகரிக்கப்பட்ட வங்கி/அஞ்சலக சேவையைப் பொறுத்தது. பொதுவான ஆன்லைன் முறை உறுதி செய்யப்படவில்லை."
+    },
+    "offline": {
+      "en": "Open the account at a Post Office or authorised bank. Request the scheme’s account-opening form and current KYC checklist. Fill it, take the required originals/copies and first deposit, and obtain the account reference/passbook after acceptance.",
+      "ta": "அஞ்சலகம் அல்லது அங்கீகரிக்கப்பட்ட வங்கியில் கணக்கைத் தொடங்கலாம். திட்டக் கணக்குத் தொடக்கப் படிவம், தற்போதைய KYC பட்டியலைக் கேளுங்கள். படிவம், கேட்ட அசல்/நகல் ஆவணங்கள், முதல் வைப்புடன் சென்று, ஏற்றுக்கொண்டதும் கணக்குக் குறிப்பு/புத்தகத்தைப் பெறவும்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "Keep the passbook/account reference issued by the Post Office or bank and check deposits and interest with that account office. No universal application-status portal is confirmed here.",
+      "ta": "அஞ்சலகம் அல்லது வங்கி வழங்கும் கணக்குப் புத்தகம்/குறிப்பைச் சேமித்து வைப்பு, வட்டியை அந்த அலுவலகத்தில் சரிபார்க்கவும். பொதுவான விண்ணப்ப நிலைத் தளம் உறுதி செய்யப்படவில்லை."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "Maturity is fifteen years from the end of the opening financial year; extension with deposits is in five-year blocks. Withdrawal conditions in the 2019 rules differ from the brief overview, so ask the office to apply the operative rules. NSI mentions section 80C and tax-free interest, but your tax regime determines deduction availability. A current quarterly rate has not been verified.",
+      "ta": "கணக்குத் தொடக்க நிதியாண்டு முடிவிலிருந்து பதினைந்து ஆண்டுகளில் முதிர்வு; வைப்புடன் ஐந்தாண்டுத் தொகுதியாக நீட்டிக்கலாம். 2019 விதிகளும் சுருக்கப் பக்கமும் எடுப்பு காலத்தை வேறுபடக் கூறுவதால் நடைமுறை விதியை அலுவலகத்தில் உறுதி செய்யவும். NSI 80C, வரியற்ற வட்டியைக் குறிப்பிடுகிறது; உங்கள் வரிமுறை கழிவுக்கான தகுதியைத் தீர்மானிக்கும். தற்போதைய காலாண்டு வட்டி உறுதி செய்யப்படவில்லை."
+    },
+    "deadline": {
+      "kind": "rules-based",
+      "text": {
+        "en": "No scholarship-style closing date applies to account opening in the published rules. Accounts and deposits are accepted according to scheme rules, age limits and the account office’s procedures.",
+        "ta": "வெளியிடப்பட்ட விதிகளில் உதவித்தொகை போன்ற கணக்குத் தொடக்க கடைசி நாள் இல்லை. வயது வரம்புகள், திட்ட விதிகள் மற்றும் கணக்கு அலுவலக நடைமுறைகளின்படி கணக்குகள்/வைப்புகள் ஏற்கப்படும்."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=55",
+      "sourceTitle": {
+        "en": "National Savings Institute – PPF",
+        "ta": "National Savings Institute – PPF"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=55",
+    "sourceExcerpt": "| # Public Provident Fund Account<br># INTRODUCTION:<br>## - Minimum deposit ₹ 500/- & Maximum deposit ₹ 1,50,000/- in a Financial year.    - Loan facility is available from 3rd financial year upto 6th financial year.    - Withdrawal is permissible every year from 7th financial year.    - Account matures on completion of fifteen complete financial years from the end of the year in which the account was opened.    - After maturity, account can be extended for any number for a block of 5 years with further deposits.    - Account can be retained indefinitely without further deposit after maturity with the prevailing rate of interest.    - The amount in the PPF account is not subject to attachment under any order or decree of a court of law.    - Deposit qualifies for deduction under Sec.80-C of I.T.Act.     - Interest earned in the account is free from Income Tax under Section -10 of I.T.Act.<br>## Click for Scheme Rule(  [1968](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=79) and  [2019](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=169)![](https://www.nsiindia.gov.in/(S(deoiet45glrwf25552azmyvi))/writereaddata/FileUploads/new1.gif) )<br>## [Click for Scheme Forms.](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=38)<br>## [Click for Interest Rate.](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=178) | |\n|  |\n\n[Back to Top](https://www.nsiindia.gov.in/(S(deoiet45glrwf25552azmyvi))/InternalPage.aspx?Id_Pk=55#) | |\n| Hyperlinking Policy \\|<br> Copyright Policy<br> \\|<br> Privacy Statement<br> \\|<br> Feed Back \\|<br> Accessibility Policy <br>  \\|<br> Disclaimer<br>**© 2013 NATIONAL SAVINGS INSTITUTE , All rights reserved**<br>**National Savings Institute, Ministry of Finance (DEA) Govt. of India  First Floor,ICCW Building.4,Deen Dayal Upadhayaya Marg,New Delhi-110002.**<br>**E-mail ID :**<br>**nsi\\[at\\]nsiindia\\[dot\\]gov\\[dot\\]in** | |  |\nPUBLIC PROVIDENT FUND SCHEME**<br>(Notified vide G.S.R. 915(E) dated 12/12/2019 and further amended vide G.S.R. 290(E) dated 05/05/2020)<br> <br>[Download PDF in English](https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf)<br>**G.S.R.915(E).--** In exercise of the powers conferred by section 3A of the Government Savings Promotion Act, 1873 (5 of 1873),the Central Government hereby makes the following Scheme, namely:- <br>**1\\. Short title and commencement**.\\- (1) This Scheme may be called the Public Provident Fund Scheme, 2019.<br>(2) It shall come into force on the date of its publication in the Official Gazette.<br>**2\\. Definitions**.-(1) In this Scheme, unless the context otherwise requires,-<br>(a) “account” means an account under this scheme;<br>(b) “account holder” means an individual in whose name the account is held;<br>(c) “Act” means the Government Savings Promotion Act, 1873 (5 of 1873);<br>(d) “Form” means forms appended to this Scheme;<br>(e) “General Rules” means the Government Savings Promotion General Rules, 2018;<br>(f) “year” means the financial year. <br>(2) Words and expressions used herein but not defined shall have the meanings respectively assigned to them in the Act and in the General Rules. <br>**3\\. Limits of number of accounts.-**(1) An individual may open an account by making an application in Form-1.<br>(2) An individual may also open one account on behalf of each minor or a person of unsound mind of whom he is the guardian:<br>Provided that only one account shall be opened in the name of a minor or a person of unsound mind by any of the guardian.<br>(3) Joint account shall not be opened under this Scheme.<br>**4\\. Limits of subscription.-**(1) A deposit which shall not be less than five hundred rupees and not more than one lakh fifty thousand rupees in multiple of fifty rupees may be made in an account in a year.<br>(2) Maximum limit of one lakh fifty thousand rupees as specified in sub-paragraph (1) by an individual shall be inclusive of the deposits made in his own account and in the account opened on behalf of the minor.<br>**5\\. Manner of making deposit.-** (1) The account shall be opened with a minimum initial deposit of five hundred rupees and thereafter deposit of any sum in multiples of fifty rupees shall be made.<br>(2) The deposit in the account subject to the limits mentioned in paragraph 4 may be made in the account in one lump sum or in instalments.<br>**6\\. Discontinuation of account.-**(1) Any account in which the account holder, having deposited five hundred rupees in the initial year, fails to deposit the minimum amount in the following years, shall be treated as discontinued.<br>(2) An account treated as discontinued under sub-paragraph (1), may be revived during its maturity period on payment of a fee of fifty rupees along with arrears of minimum deposit of five hundred rupees for each year of default:<br>Provided that the balance in a discontinued account not revived by the account holder before its maturity shall continue to earn interest at the rate applicable to the Scheme from time to time.<br>(3) The account holder of a discontinued account shall not be eligible to open a new account before closure of such discontinued account after maturity:<br>Provided that the facility of loan and partial withdrawal shall not be allowed in such an account and the account holder shall be prohibited from opening another account in his name under this Scheme till final closure of such account.<br>(4) Facility of loan and partial withdrawal shall be allowed to regular accounts only as per the provisions of this Scheme. <br>(5) The total deposit in a year as specified in paragraph 4, shall be inclusive of deposits made in respect of years of default of the preceding years but excluding the default fee. <br>**7\\. Interest.-**(1)The deposits made in the account between 12th December, 2019 to 31st March, 2020 (both days inclusive) and the balances at the credit of the account shall bear interest at the rate of 7.9 per cent. per annum. Lowest balance at the credit of an account between the close of the fifth day and the end of the month shall be eligible for interest.<br>(1A) The deposits made in the account on or after the 1st day of April, 2020 and the balances at the credit of the account shall bear interest at the rate of 7.1 per cent. per annum. Lowest balance at the credit of an account between the close of the fifth day and the end of the month shall be eligible for interest.<br>**Sub paragraph (1) amended and sub paragraph (1A) inserted vide G.S.R. 290 (E) vide dated 05/05/2020**<br>(2) Interest shall be credited to the account at the end of each year.<br>(3) Interest shall be credited at the end of the year irrespective of the change of the account office due to transfer of the account during the year.<br>**8\\. Loans.-** (1) At any time after the expiry of one year from the end of the year in which the initial subscription was made but before expiry of five years from the end of the year in which the initial subscription was made, the account holder may, apply in Form-2, to the accounts office for obtaining a loan consisting of a sum of whole rupees not exceeding twenty-five per cent.of the amount that stood to his credit at the end of the second year immediately preceding the year in which the loan is applied for.<br>(2) In case of an account opened on behalf of a minor or a person of unsound mind, the guardian may apply for the loan for the benefit of the minor or the person of unsound mind by submitting the following certificate to the accounts office, namely:-<br>“Certified that the amount sought to be withdrawn is required for the use and welfare of Shri/Smt./Master/ Kumari……………………………. who is a minor/ a person of unsound mind/ a person incapable of operating his account due to physical infirmity and is alive on this……the day of…………..(month), ……….(year).”. <br>(3) An account holder shall not be entitled to get a fresh loan so long as earlier loan has not been repaid in full together with interest thereon.<br>(4) An account holder shall be entitled for only one loan in a year. <br>**9\\. Repayment of loan and interest.-**(1) The principal amount of a loan shall be repaid by the account holder before the expiry of thirty-six months from the first day of the month following the month in which the loan is sanctioned:<br>Provided that the repayment may be made either in one lump sum or in instalments.<br>(2) After the principal amount of the loan is fully repaid, the account holder shall pay interest thereon in not more than two monthly instalments at the rate of one per cent.per annum of the principal for the period commencing from the first day of the month following the month in which the loan is drawn upto the last day of the month in which the last instalment of the loan is repaid:<br>Provided that where the loan is not repaid, or is repaid only in part, within a period of thirty-six months, interest on the amount of loan outstanding shall be charged at six per cent. per annum instead of at one per cent.per annum with effect from the first day of the month following the month in which the loan was obtained, to the last day of the month in which the loan is finally repaid.<br>(3) The interest on the amount of loan outstanding under the proviso to sub-paragraph (2) and any portion of interest payable, but not paid, on any loan, the principal amount of which has already been repaid within the period of thirty-six months, may, on becoming due, be debited to the holder’s account.<br>(4) The interest recoverable shall accrue to the Central Government.<br>**(** 5) The interest on outstanding loans which are not paid before the expiry of thirty-six months or paid partly shall be debited to the holder’s account at the end of each year.<br>(6) In case of death of the account holder, the nominee or legal heir shall be liable to pay interest on the loan availed by the account holder but not repaid before his death. Such amount of due interest shall be adjusted at the time of final closure of the account.<br>**10\\. Withdrawal from account.-**(1) Any time after the expiry of five years from the end of the year in which the account was opened, the account holder may, avail withdrawal by applying in Form-2, from the balance to his credit, an amount not exceeding fifty per cent. of the amount that stood to his credit at the end of the fourth year immediately preceding the year of withdrawal or at the end of the preceding year, whichever is lower:<br>Provided that the amount of loan outstanding, if any, along with interest shall be paid by the account holder before availing the facility of withdrawal under this paragraph:<br>Provided further that the facility of withdrawal may be availed only once in a year only from the accounts which have not become discontinued.<br>(2) In case of an account opened on behalf of a minor, or a person of unsound mind, the guardian may apply for the withdrawal for the benefit of the minor or a person of unsound mind by submitting the following certificate to the accounts office, namely:-<br>“Certified that the amount sought to be withdrawn is required for the use and welfare of Shri/Smt./Master/ Kumari……………………………. who is a minor/ a person of unsound mind/ a person incapable of operating his account due to physical infirmity and is alive on this……the day of…………..(month), ……….(year).”.<br>**11.Closure of account or continuation of account without deposits after maturity.-**(1) Any time after the expiry of fifteen years from the end of the year in which the account was opened, the account holder may apply in Form-3 to the accounts office for the closure of his account. The accounts office shall allow the withdrawal of the entire balance along with due interest up to the last day of the month preceding the month in which the account is closed.<br>(2) The account holder may retain his account after maturity without making any further deposits for any period and the balance in the account will continue to earn interest at the rate applicable to the Scheme:<br>Provided that the account holder may make one withdrawal, in each year, of any amount within the balance.<br>(3) Once the account is continued without deposits for more than a year, the account holder shall not have the option again to continue the account with deposits.<br>**12\\. Extension of account with deposits after maturity.-**(1)Subject to the provisions of paragraph 11, the account holder on the expiry of fifteen years from the end of the year in which the account was opened, may extend his account and continue to make deposit under paragraph 4 for a further block period of five years by applying to the accounts office in Form-4.<br>(2) The option of extension of account under sub-paragraph (1) shall be made by the account holder before expiry of one year from the maturity of the account:<br>Provided that an account opened on behalf of a minor or a person of unsound mind may be extended at the request of the guardian.<br>(3) No deposits can be made in the account, if the account holder fails to give his option to continue the account within one year from the date of maturity. Any deposit made in such account shall be treated as irregular and refunded by the accounts office immediately without any interest:<br>Provided that the balance in the account on the date of maturity shall continue to earn interest upto the end of the month preceeding the month of closure.<br>(4) Facility of partial withdrawal under paragraph 10 of the Scheme shall be available to the account extended under sub-paragraph (1), subject to the condition that the total withdrawal during the block period of five years shall not exceed sixty per cent. of the balance at credit at the commencement of the block period:<br>Provided that the withdrawal, subject to the ceiling as specified above may be made either in a single or in yearly instalments.<br>(5) Provisions of sub-paragraphs (1) to (4) shall also apply on accounts after maturity on expiry of the each extended block period of five years. <br>(6) If the account is continued with deposits for one or more five block periods, the account holder may leave the account without deposits on completion of any block period and the account shall continue to earn interest till it is closed and the account holder may make one withdrawal every year from the account.<br>(7) An account holder who has given his option for the extension of the account for a period of five years shall not have the option to withdraw his request at a later stage.<br>**13.Premature closure of account.-**(1) An account holder shall be allowed premature closure of his account or the account of a minor or person of unsound mind of whom is the guardian on an application to the accounts office in Form-5, on any of the following grounds, namely:-<br>(a) treatment of life threatening disease of the account holder, his spouse or dependent children or parents, on production of supporting documents and medical reports confirming such disease from treating medical authority;<br>(b) higher education of the account holder, or dependent children on production of documents and fee bills in confirmation of admission in a recognised institute of higher education in India or abroad;<br>(c) on change in residency status of the account holder on production of copy of Passport and visa or Income-tax return:<br>Provided that an account under this Scheme shall not be closed before the expiry of five years from the end of the year in which the account was opened :<br>Provided further that on such premature closure, interest in the account shall be allowed at a rate which shall be lower by one percent. than the rate at which interest has been credited in the account from time to time **since the date of opening of the account, or the date of extension of the account, as the case may be.**<br>**14.Closure of account on death of the account holder.-**(1) In the event of the death of the account holder, the account shall be closed and the nominee or the legal heir shall not be allowed to continue the account.<br>(2) The balance in the account of the deceased account holder shall earn interest till the end of the month preceeding the month in which the eligible balance is paid to the nominee or the legal heir, as the case may be.<br>**15\\. Protection of credit balance from attachment.-** Amount standing to the credit of any account holder shall not be liable to attachment under any order or decree of any court in respect of any debt or liability incurred by the account holder.<br>**16.Application of General Rules.-** Provisions of the General Rules shall, so far as may be, apply in relation to the matters for which no provisions have been made in this Scheme.<br>**17\\. Power to relax.-** Where the Central Government is satisfied that the operation of any of the provisions of this Scheme causes undue hardship to an account holder, it may, by order for reasons to be recorded in writing, relax the requirements of that provision or provisions in a manner not inconsistent with the provisions of the Act. | |\n|  |\n\n[Back to Top](https://www.nsiindia.gov.in/(S(gp3pc555teijny454kgryi55))/InternalPage.aspx?Id_Pk=169#) | |\n| Hyperlinking Policy \\|<br> Copyright Policy<br> \\|<br> Privacy Statement<br> \\|<br> Feed Back \\|<br> Accessibility Policy <br>  \\|<br> Disclaimer<br>**© 2013 NATIONAL SAVINGS INSTITUTE , All rights reserved**<br>**National Savings Institute, Ministry of Finance (DEA) Govt. of India  First Floor,ICCW Building.4,Deen Dayal Upadhayaya Marg,New Delhi-110002.**<br>**E-mail ID :**<br>**nsi\\[at\\]nsiindia\\[dot\\]gov\\[dot\\]in** | |  |"
+  },
+  {
+    "id": "ssy",
+    "category": "investment",
+    "name": {
+      "en": "Sukanya Samriddhi Account",
+      "ta": "செல்வமகள் சேமிப்புத் திட்டம் (சுகன்யா சம்ரிதி)"
+    },
+    "department": {
+      "en": "National Savings Institute, Ministry of Finance",
+      "ta": "தேசிய சேமிப்பு நிறுவனம், நிதி அமைச்சகம்"
+    },
+    "keywords": "sukanya girl child daughter selvamagal ponnu kuzhandhai செல்வமகள் பெண் குழந்தை மகள் சேமிப்பு",
+    "purpose": {
+      "en": "Savings account for a girl child's education and future.",
+      "ta": "பெண் குழந்தையின் கல்வி மற்றும் எதிர்காலத்திற்கான சேமிப்புக் கணக்கு."
+    },
+    "benefits": {
+      "en": [
+        "Annual deposits ₹250–₹1,50,000",
+        "Account matures 21 years from opening; deposits are permitted for 15 years under the 2019 rules"
+      ],
+      "ta": [
+        "ஆண்டுவைப்பு ₹250–₹1,50,000",
+        "தொடங்கியதிலிருந்து 21 ஆண்டுகளில் முதிர்வு; 2019 விதிகளின்படி 15 ஆண்டுகள் வைப்புச் செய்யலாம்"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "A guardian opens the account for a girl who has not attained age 10",
+        "Only one account per girl; the 2019 rules generally allow accounts for two girls in a family, with documented multiple-birth exceptions"
+      ],
+      "ta": [
+        "10 வயதை எட்டாத பெண் குழந்தைக்குப் பாதுகாவலர் கணக்கைத் தொடங்கலாம்",
+        "ஒவ்வொரு பெண் குழந்தைக்கும் ஒரு கணக்கு; 2019 விதிகளில் பொதுவாக குடும்பத்தில் இரு பெண் குழந்தைகள், ஆவணப்படுத்தப்பட்ட பல்குழந்தைப் பிறப்பு விதிவிலக்குகள் உள்ளன"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Not a general adult savings scheme",
+        "Education withdrawals and early closure for marriage are conditional; marriage closure requires age 18 or above"
+      ],
+      "ta": [
+        "பொதுவான பெரியோர் சேமிப்புத் திட்டம் அல்ல",
+        "கல்வி எடுப்பு, திருமணத்துக்கான முன்கூட்டிய மூடலுக்கு நிபந்தனைகள்; திருமண மூடலுக்கு 18 வயது அல்லது மேல் தேவை"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "Child’s birth certificate and account-opening application",
+        "Guardian’s identity/address documents under the General Rules; ask the account office for the current checklist"
+      ],
+      "ta": [
+        "குழந்தையின் பிறப்புச் சான்று மற்றும் கணக்குத் தொடக்க விண்ணப்பம்",
+        "பொதுவிதிகளின்படி பாதுகாவலரின் அடையாளம்/முகவரி ஆவணங்கள்; தற்போதைய பட்டியலை அலுவலகத்தில் பெறவும்"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Open the account at a Post Office or authorised bank. Request the scheme’s account-opening form and current KYC checklist. Fill it, take the required originals/copies and first deposit, and obtain the account reference/passbook after acceptance.",
+        "Use the official “Scheme Forms” link for the correct form. The office verifies identity and eligibility before opening the account.",
+        "Keep the acknowledgement and plan annual deposits within the scheme limits. Ask the office about withdrawal/closure rules before committing money."
+      ],
+      "ta": [
+        "அஞ்சலகம் அல்லது அங்கீகரிக்கப்பட்ட வங்கியில் கணக்கைத் தொடங்கலாம். திட்டக் கணக்குத் தொடக்கப் படிவம், தற்போதைய KYC பட்டியலைக் கேளுங்கள். படிவம், கேட்ட அசல்/நகல் ஆவணங்கள், முதல் வைப்புடன் சென்று, ஏற்றுக்கொண்டதும் கணக்குக் குறிப்பு/புத்தகத்தைப் பெறவும்.",
+        "சரியான படிவத்துக்கு அதிகாரப்பூர்வ “Scheme Forms” இணைப்பைப் பயன்படுத்தவும். கணக்கைத் தொடங்கும் முன் அலுவலகம் அடையாளம், தகுதியைச் சரிபார்க்கும்.",
+        "ரசீதைச் சேமித்து ஆண்டுவைப்பு வரம்புக்குள் திட்டமிடவும். பணத்தை வைப்பதற்கு முன் பணம் எடுப்பு/மூடல் விதிகளைக் கேளுங்கள்."
+      ]
+    },
+    "overview": {
+      "en": "Savings account for a girl child's education and future.",
+      "ta": "பெண் குழந்தையின் கல்வி மற்றும் எதிர்காலத்திற்கான சேமிப்புக் கணக்கு."
+    },
+    "whoShouldApply": {
+      "en": "A guardian opens the account for a girl who has not attained age 10 Only one account per girl; the 2019 rules generally allow accounts for two girls in a family, with documented multiple-birth exceptions",
+      "ta": "10 வயதை எட்டாத பெண் குழந்தைக்குப் பாதுகாவலர் கணக்கைத் தொடங்கலாம் ஒவ்வொரு பெண் குழந்தைக்கும் ஒரு கணக்கு; 2019 விதிகளில் பொதுவாக குடும்பத்தில் இரு பெண் குழந்தைகள், ஆவணப்படுத்தப்பட்ட பல்குழந்தைப் பிறப்பு விதிவிலக்குகள் உள்ளன"
+    },
+    "online": {
+      "en": "The NSI source publishes scheme rules and forms; it is not an account-opening application. Online opening, if offered, depends on the chosen authorised bank or Post Office service. A universal online route is not confirmed.",
+      "ta": "NSI ஆதாரம் திட்ட விதிகள், படிவங்களை வெளியிடுகிறது; கணக்குத் தொடக்க விண்ணப்பம் அல்ல. ஆன்லைன் தொடக்கம் தேர்ந்தெடுத்த அங்கீகரிக்கப்பட்ட வங்கி/அஞ்சலக சேவையைப் பொறுத்தது. பொதுவான ஆன்லைன் முறை உறுதி செய்யப்படவில்லை."
+    },
+    "offline": {
+      "en": "Open the account at a Post Office or authorised bank. Request the scheme’s account-opening form and current KYC checklist. Fill it, take the required originals/copies and first deposit, and obtain the account reference/passbook after acceptance.",
+      "ta": "அஞ்சலகம் அல்லது அங்கீகரிக்கப்பட்ட வங்கியில் கணக்கைத் தொடங்கலாம். திட்டக் கணக்குத் தொடக்கப் படிவம், தற்போதைய KYC பட்டியலைக் கேளுங்கள். படிவம், கேட்ட அசல்/நகல் ஆவணங்கள், முதல் வைப்புடன் சென்று, ஏற்றுக்கொண்டதும் கணக்குக் குறிப்பு/புத்தகத்தைப் பெறவும்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "Keep the passbook/account reference issued by the Post Office or bank and check deposits and interest with that account office. No universal application-status portal is confirmed here.",
+      "ta": "அஞ்சலகம் அல்லது வங்கி வழங்கும் கணக்குப் புத்தகம்/குறிப்பைச் சேமித்து வைப்பு, வட்டியை அந்த அலுவலகத்தில் சரிபார்க்கவும். பொதுவான விண்ணப்ப நிலைத் தளம் உறுதி செய்யப்படவில்லை."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "Minimum ₹250 and maximum ₹1.5 lakh per financial year. Deposits for 15 years; maturity at 21 years from opening. Higher-education withdrawal is conditional and needs documentary evidence. NSI describes 80C and tax-free interest; confirm deduction under your tax regime. No current quarterly interest rate has been checked.",
+      "ta": "நிதியாண்டுக்கு குறைந்தது ₹250, அதிகபட்சம் ₹1.5 லட்சம். 15 ஆண்டுகள் வைப்பு; தொடங்கி 21 ஆண்டுகளில் முதிர்வு. உயர்கல்வி எடுப்புக்கு நிபந்தனைகள், ஆவணச் சான்றுகள் தேவை. NSI 80C மற்றும் வரியற்ற வட்டியைக் கூறுகிறது; உங்கள் வரிமுறையில் கழிவை உறுதி செய்யவும். தற்போதைய காலாண்டு வட்டி சரிபார்க்கப்படவில்லை."
+    },
+    "deadline": {
+      "kind": "rules-based",
+      "text": {
+        "en": "No scholarship-style closing date applies to account opening in the published rules. Accounts and deposits are accepted according to scheme rules, age limits and the account office’s procedures.",
+        "ta": "வெளியிடப்பட்ட விதிகளில் உதவித்தொகை போன்ற கணக்குத் தொடக்க கடைசி நாள் இல்லை. வயது வரம்புகள், திட்ட விதிகள் மற்றும் கணக்கு அலுவலக நடைமுறைகளின்படி கணக்குகள்/வைப்புகள் ஏற்கப்படும்."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
+      "sourceTitle": {
+        "en": "National Savings Institute – SSY",
+        "ta": "National Savings Institute – SSY"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
+    "sourceExcerpt": "| # Sukanya Samriddhi Account Scheme<br># INTRODUCTION:<br>## - Minimum deposit ₹ 250/- Maximum deposit ₹ 1.5 Lakh in a financial year.    - Account can be opened in the name of a girl child till she attains the age of 10 years.     - Only one account can be opened in the name of a girl child.     - Account can be opened in Post offices and in authorised banks.     - Withdrawal shall be allowed for the purpose of higher education of the Account holder to meet education expenses.     - The account can be prematurely closed in case of marriage of girl child after her attaining the age of 18 years.     - The account can be transferred anywhere in India from one Post office/Bank to another.     - The account shall mature on completion of a period of 21 years from the date of opening of account.     - Deposit qualifies for deduction under Sec.80-C of I.T.Act.     - Interest earned in the account is free from Income Tax under Section -10 of I.T.Act.<br>## Click for Scheme Rule( [2014](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=174) and  [2016](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=177) and   [2019](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=171)![](https://www.nsiindia.gov.in/(S(3x3itx55l4gpxs5541yhwrmr))/writereaddata/FileUploads/new1.gif) )<br>## [Click for Scheme Forms.](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=38)<br>## [Click for Interest Rate.](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=179) | |\n|  |\n\n[Back to Top](https://www.nsiindia.gov.in/(S(3x3itx55l4gpxs5541yhwrmr))/InternalPage.aspx?Id_Pk=89#) | |\n| Hyperlinking Policy \\|<br> Copyright Policy<br> \\|<br> Privacy Statement<br> \\|<br> Feed Back \\|<br> Accessibility Policy <br>  \\|<br> Disclaimer<br>**© 2013 NATIONAL SAVINGS INSTITUTE , All rights reserved**<br>**National Savings Institute, Ministry of Finance (DEA) Govt. of India  First Floor,ICCW Building.4,Deen Dayal Upadhayaya Marg,New Delhi-110002.**<br>**E-mail ID :**<br>**nsi\\[at\\]nsiindia\\[dot\\]gov\\[dot\\]in** | |  |\nSukanya Samriddhi Account Scheme**<br>(Notified vide G.S.R. 914(E) dated 12/12/2019 and further amended vide G.S.R. 288(E) dated 05/05/2020)<br> <br>[Download PDF in English](https://www.nsiindia.gov.in/writereaddata/SchemeRules/SukanyaSamriddhiAccountSchemeRule.pdf)<br>**G.S.R. 914(E)**-In exercise of the powers conferred by section 3A of the Government Savings Promotion Act, 1873 (5 of 1873), the Central Government hereby makes the following Scheme, namely:-<br>**1\\. Short title and commencement.-**(1) This Scheme may be called the Sukanya Samriddhi Account Scheme, 2019.<br>(2) It shall come into force on the date of its publication in the Official Gazette.<br>**2\\. Definitions.-**(1) In this Scheme, unless the context otherwise requires,-<br>1. “account” means an account opened under this Scheme; <br>   <br>2. “account holder” means a girl child in whose name the account is held;<br>   <br>3. “Act” means the Government Savings Promotion Act, 1873 (5 of 1873);<br>   <br>4. “birth certificate” means birth certificate issued by the municipal authority or any office authorised to issue birth and death certificate by the Registrar of Births and Deaths or the Indian Consulate as defined in clause (d) of sub-section (1) of section 2 of the Citizenship Act, 1955 (57 of 1955);<br>   <br>5. “family” means a unit consisting of a person and his spouse (both or either of whom are alive or deceased) and their children, adopted or otherwise;<br>   <br>6. “financial year” means the period commencing on the 1stday of April and ending on the 31stday of March of the following year;<br>   <br>7. “Form” means forms appended to this Scheme;<br>   <br>8. “General Rules” means the Government Savings Promotion General Rules, 2018;<br>   <br>9. “maturity” means maturity of an account on completion of a period of twenty-one years from the date of its opening. <br>   <br>(2) Words and the expressions used herein but not defined shall have the meanings respectively assigned to them in the Act and the General Rules. <br>**3\\. Opening of account.-**(1) The account may be opened by one of the guardian in the name of a girl child, who has not attained the age of ten years as on the date of opening of the account.<br>(2) Every account holder shall have a single account under this Scheme.<br>(3) The application in Form-1 for opening an account shall be accompanied by birth certificate of the girl child in whose name the account is to be opened, along with required documents of guardian. <br>(4) An account under this Scheme may be opened for a maximum of two girl children in one family:<br>Provided that more than two accounts may be opened in a family if such children are born in the first or in the second order of birth or in both, on submission of an affidavit by the guardian supported with birth certificates of the twins/triplets regarding the birth of such multiple girl children in the first two orders of birth in a family:<br>Provided further that the above proviso shall not apply to girl child of the second order of birth, if the first order of birth in the family results in two or more surviving girl children.<br>**4.Deposits.-**(1) The account may be opened with a minimum initial deposit of two hundred and fifty rupees and in multiples of fifty rupees thereafter and subsequent deposits shall be in multiples of fifty rupees subject to the condition that a minimum of two hundred and fifty rupees shall be made as deposit in a financial year in one account.<br>(2) The total amount deposited in an account shall not exceed one lakh fifty thousand rupees in a financial year: <br>Provided that the deposit in excess of one lakh fifty thousand rupees in any financial year, if accepted due to any accounting error, shall not be eligible for any interest and be returned immediately to the depositor. <br>(3) Deposits may be made in the account till the completion of a period of fifteen years from the date of opening of the account. <br>(4) An account in which minimum amount as specified in sub-paragraph (1) has not been deposited shall be considered as an account under default: <br>Provided that an account under default may be regularised any time till completion of a period of fifteen years from the date of opening of account on payment of a penalty of fifty rupees for each year of default along with the minimum annual deposit in respect of the defaulted years.<br>(5) In case of an account under default, if not regularised within the time specified under sub-paragraph (4), then the whole deposit, including the deposits made prior to the date of default, shall be eligible for interest at the rate applicable to the Scheme till closure of the account.<br>**5\\. Interest on deposit.-**(1) The deposit made in the account between 12th December, 2019 to 31st March, 2020 (both days inclusive) and the balances at the credit of the account shall earn interest at the rate of 8.4 per cent per annum. <br>(1A) The deposit made in the account on or after the 1st day of April, 2020 and the balances at the credit of the account shall earn interest at the rate of 7.6 per cent. per annum. <br>**Sub paragraph 5(1) amended and sub paragraph 5(1A) inserted vide G.S.R. No. 288 (E) dated 05/05/2020**<br>(2) The interest shall be calculated for the calendar month on the lowest balance in the account between the close of the fifth day and the end of the month. The interest shall be credited to the account at the end of each financial year and any amount of interest in fraction of a rupee shall be rounded off to the nearest rupee and for this purpose any amount of fifty paisa or more shall be treated as one rupee and any amount less than fifty paisa shall be ignored.<br>(3) Interest shall be credited at the end of the financial year irrespective of the change of the account office due to transfer of the account during the financial year.<br>**6\\. Operation of account.-**(1) The account shall be operated by the guardian till the account holder attains the age of eighteen years. The account shall be operated by the account holder herself after attaining age of eighteen years by submitting necessary documents.<br>**7\\. Premature closure of account.-**(1) In the event of death of the account holder, the account shall be closed immediately on application in Form-2, on production of death certificate issued by the competent authority and the balance at the credit of the account and interest due thereon till the date of death shall be paid to the guardian.<br>(2) Interest for the period between the date of death of the account holder and date of closure of the account shall be paid at the rate applicable on Post Office Savings Account for the balance held in the account.<br>(3) Where the accounts office is satisfied that in case of extreme compassionate grounds such as medical support in life-threatening diseases of the account holder or death of the guardian that the operation or continuation of the account is causing undue hardship to the account holder, it may, after complete documentation establishing the grounds for such closure, by order and for reasons to be recorded in writing, allow premature closure of the account. Outstanding balance in the account with interest due as applicable to the Scheme shall be paid to the account holder or guardian, as the case may be:<br>Provided that no premature closure of an account under this sub-paragraph shall be made before completion of five years from the date of opening of the account.<br>**8\\. Withdrawal.-**(1) On an application in Form-3, withdrawal of upto a maximum of fifty per cent. of the amount in the account at the end of the financial year preceding the year of application for withdrawal, shall be allowed for the purpose of education of the account holder:<br>Provided that such withdrawal shall be allowed after the account holder attains the age of eighteen years or has passed tenth standard, whichever is earlier.<br>(2) The application for withdrawal under sub-paragraph (1) shall be accompanied by documentary proof in the form of a confirmed offer of admission of the account holder in an educational institution or a fee-slip from such institution indicating such financial requirement.<br>(3) The withdrawal under sub-paragraph (1) may be made in one lump sum or in instalments, not exceeding one per year, for a maximum of five years, subject to the ceiling specified in sub-paragraph (1): <br>Provided that the amount of withdrawal shall be restricted to the actual requirement on account of fee and other charges required at the time of admission as shown in the offer of admission or the relevant fee-slip issued by the educational institution. <br>**9\\. Closure on maturity.-**(1) The account shall mature on completion of a period of twenty-one years from the date of its opening.<br>(2) The closure of the account may also be permitted before completion of twenty-one years if the account holder on an application makes a request for such closure for the reason of intended marriage of the account holder on furnishing of a declaration duly signed on non-judicial stamp paper attested by the notary supported with proof of age confirming that the applicant will not be less than eighteen years of age on the date of marriage:<br>Provided that no such closure shall be allowed before one month from the date of the intended marriage or after three months from the date of marriage.<br>(3) On an application in Form-4 by the account holder, the balance outstanding along with interest as applicable under paragraph 5 shall be payable to the account holder.<br>**10\\. Application of General Rules.-** Provisions of the General Rules shall, so far as may be, apply in relation to the matters for which no provisions have been made in this Scheme.<br>**11\\. Power to relax.-** Where the Central Government is satisfied that the operation of any of the provisions of this Scheme causes undue hardship to the account holder, it may, by order and for reasons to be recorded in writing, relax the requirement of that provision or provisions in respect of such account holder, in a manner not inconsistent with the provisions of the Act. | |\n|  |\n\n[Back to Top](https://www.nsiindia.gov.in/(S(wyocziit3o1x0r55efqnvhzj))/InternalPage.aspx?Id_Pk=171#) | |\n| Hyperlinking Policy \\|<br> Copyright Policy<br> \\|<br> Privacy Statement<br> \\|<br> Feed Back \\|<br> Accessibility Policy <br>  \\|<br> Disclaimer<br>**© 2013 NATIONAL SAVINGS INSTITUTE , All rights reserved**<br>**National Savings Institute, Ministry of Finance (DEA) Govt. of India  First Floor,ICCW Building.4,Deen Dayal Upadhayaya Marg,New Delhi-110002.**<br>**E-mail ID :**<br>**nsi\\[at\\]nsiindia\\[dot\\]gov\\[dot\\]in** | |  |"
+  },
+  {
+    "id": "pmegp",
+    "category": "business",
+    "name": {
+      "en": "PMEGP – Prime Minister's Employment Generation Programme",
+      "ta": "PMEGP – பிரதமரின் வேலைவாய்ப்பு உருவாக்கத் திட்டம்"
+    },
+    "department": {
+      "en": "KVIC, Ministry of MSME",
+      "ta": "KVIC, MSME அமைச்சகம்"
+    },
+    "keywords": "business loan subsidy startup tholil kadan enterprise தொழில் கடன் மானியம் வணிகம்",
+    "purpose": {
+      "en": "Credit-linked subsidy to start new micro enterprises.",
+      "ta": "புதிய சிறு தொழில்களைத் தொடங்க கடனுடன் இணைந்த மானியம்."
+    },
+    "benefits": {
+      "en": [
+        "Credit-linked subsidy; general category own contribution 10%, subsidy 15% urban / 25% rural",
+        "Special category own contribution 5%, subsidy 25% urban / 35% rural, subject to documented category and bank approval"
+      ],
+      "ta": [
+        "கடனுடன் இணைந்த மானியம்; பொதுப் பிரிவு சொந்தப் பங்கு 10%, மானியம் நகரம் 15% / கிராமம் 25%",
+        "சிறப்புப் பிரிவு சொந்தப் பங்கு 5%, மானியம் நகரம் 25% / கிராமம் 35%; பிரிவுச் சான்று, வங்கி ஒப்புதல் அவசியம்"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Above age 18; no income ceiling for the new-unit route",
+        "Class VIII pass required for projects above ₹10 lakh manufacturing or ₹5 lakh business/service",
+        "New viable enterprise; only one member of a family (self and spouse) can benefit in this route"
+      ],
+      "ta": [
+        "18 வயதுக்கு மேல்; புதிய தொழில் முறைக்கு வருமான உச்சவரம்பு இல்லை",
+        "உற்பத்தியில் ₹10 லட்சம் அல்லது வணிகம்/சேவையில் ₹5 லட்சத்துக்கு மேல் திட்டங்களுக்கு எட்டாம் வகுப்பு தேர்ச்சி தேவை",
+        "புதிய சாத்தியமான தொழில்; குடும்பத்தில் (தானும் துணையும்) ஒருவர் மட்டும் இம்முறையில் பயன்பெறலாம்"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Existing units and units already receiving government subsidy are excluded from the new-unit route",
+        "Negative-list activities and non-viable projects are not automatically financeable; a loan remains repayable"
+      ],
+      "ta": [
+        "புதிய தொழில் முறையில் பழைய தொழில்கள், ஏற்கெனவே அரசு மானியம் பெற்ற தொழில்கள் விலக்கப்படுகின்றன",
+        "விலக்குப் பட்டியல் செயல்கள், சாத்தியமற்ற திட்டங்களுக்கு கடன் உறுதி இல்லை; கடன் திருப்பிச் செலுத்தப்பட வேண்டும்"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "Photo, Aadhaar, PAN, mobile number and bank details",
+        "Detailed Project Report (costs, operations and financial projections)",
+        "Education/EDP/skill-training certificate where applicable",
+        "Caste, special-category and rural-area certificates where relevant; agency may request additional documents"
+      ],
+      "ta": [
+        "புகைப்படம், ஆதார், PAN, மொபைல் எண், வங்கி விவரங்கள்",
+        "விரிவான திட்ட அறிக்கை (செலவு, செயல்முறை, நிதிக் கணிப்புகள்)",
+        "பொருந்தும் கல்வி/EDP/திறன் பயிற்சிச் சான்று",
+        "பொருந்தும் சாதி, சிறப்புப் பிரிவு, கிராமப் பகுதி சான்றுகள்; அமைப்பு கூடுதல் ஆவணங்கள் கேட்கலாம்"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Open the official PMEGP FAQ and use the portal’s application route; the former KVIC portal was not readable during this check.",
+        "Prepare a DPR and the documented checklist. Fill registration/application information and select the implementing agency from the offered list (KVIC, DIC, KVIB or Coir Board as relevant).",
+        "Choose your preferred financing bank and alternate bank if offered. Upload requested certificates, review and submit.",
+        "The implementing agency assesses the application and forwards qualifying cases to the bank. The bank makes its own credit decision. Keep SMS and reference details.",
+        "After sanction, follow the bank’s own-contribution and training requirements. The FAQ requires contribution and EDP certificate within 30 working days of sanction communication; confirm your actual sanction letter."
+      ],
+      "ta": [
+        "அதிகாரப்பூர்வ PMEGP FAQ-இல் தள விண்ணப்ப முறையைப் பயன்படுத்தவும்; முந்தைய KVIC தளத்தை இச்சரிபார்ப்பில் படிக்க முடியவில்லை.",
+        "DPR மற்றும் ஆவணங்களைத் தயாரிக்கவும். பதிவு/விண்ணப்ப விவரங்களை நிரப்பி பட்டியலில் பொருந்தும் KVIC, DIC, KVIB அல்லது Coir Board அமைப்பைத் தேர்வு செய்யவும்.",
+        "முதன்மை வங்கி, வழங்கப்பட்டால் மாற்று வங்கியைத் தேர்வு செய்யவும். சான்றுகளைப் பதிவேற்றி சரிபார்த்து சமர்ப்பிக்கவும்.",
+        "அமைப்பு மதிப்பிட்டு தகுதியான விண்ணப்பத்தை வங்கிக்கு அனுப்பும். கடன் முடிவை வங்கி எடுக்கும். SMS, குறிப்பு விவரங்களைச் சேமிக்கவும்.",
+        "ஒப்புதலுக்குப் பின் சொந்தப் பங்கு, பயிற்சி நிபந்தனைகளைப் பின்பற்றவும். FAQ, ஒப்புதல் தகவலிலிருந்து 30 வேலை நாட்களுக்குள் பங்கு/EDP சான்றைக் கூறுகிறது; உங்கள் ஒப்புதல் கடிதத்தில் உறுதி செய்யவும்."
+      ]
+    },
+    "overview": {
+      "en": "PMEGP supports new viable non-farm micro-enterprises through bank credit linked to margin-money subsidy. Margin money is not an instant cash grant: the bank appraises the project and subsidy adjustment has conditions. A separate second-loan route exists for qualifying existing units.",
+      "ta": "PMEGP புதிய சாத்தியமான வேளாண்மை அல்லாத சிறுதொழில்களுக்கு மானியத்துடன் இணைந்த வங்கிக் கடன் வழங்குகிறது. மானியம் உடனடி பணக் கொடை அல்ல; வங்கி திட்டத்தை மதிப்பிடும், மானியச் சரிசெய்தலுக்கு நிபந்தனைகள் உள்ளன. தகுதியுள்ள பழைய தொழில்களுக்கு தனி இரண்டாம் கடன் முறை உள்ளது."
+    },
+    "whoShouldApply": {
+      "en": "Above age 18; no income ceiling for the new-unit route Class VIII pass required for projects above ₹10 lakh manufacturing or ₹5 lakh business/service New viable enterprise; only one member of a family (self and spouse) can benefit in this route",
+      "ta": "18 வயதுக்கு மேல்; புதிய தொழில் முறைக்கு வருமான உச்சவரம்பு இல்லை உற்பத்தியில் ₹10 லட்சம் அல்லது வணிகம்/சேவையில் ₹5 லட்சத்துக்கு மேல் திட்டங்களுக்கு எட்டாம் வகுப்பு தேர்ச்சி தேவை புதிய சாத்தியமான தொழில்; குடும்பத்தில் (தானும் துணையும்) ஒருவர் மட்டும் இம்முறையில் பயன்பெறலாம்"
+    },
+    "online": {
+      "en": "The FAQ confirms online registration/application, selection of implementing agency and preferred bank, and document uploads. Follow the portal’s current labels rather than an unverified deep link.",
+      "ta": "FAQ ஆன்லைன் பதிவு/விண்ணப்பம், செயல்படுத்தும் அமைப்பு, வங்கி தேர்வு, ஆவணப் பதிவேற்றத்தை உறுதி செய்கிறது. உறுதியற்ற நேரடி இணைப்பைவிட தளத்தின் தற்போதைய தேர்வுகளைப் பின்பற்றவும்."
+    },
+    "offline": {
+      "en": "The FAQ says offline PMEGP forms are downloadable in regional languages and are submitted to the nearest implementing agency. Visit KVIC, KVIB or DIC for assistance with your DPR and documents.",
+      "ta": "FAQ பிராந்திய மொழிகளில் ஆஃப்லைன் படிவங்களைப் பதிவிறக்கி அருகிலுள்ள செயல்படுத்தும் அமைப்பில் சமர்ப்பிக்கலாம் என்கிறது. DPR, ஆவண உதவிக்கு KVIC, KVIB அல்லது DIC-ஐ அணுகவும்."
+    },
+    "applicationLanguage": {
+      "en": "Regional-language offline forms are officially described, but Tamil specifically and the online application’s supported languages have not been confirmed.",
+      "ta": "பிராந்திய மொழி ஆஃப்லைன் படிவங்கள் கூறப்பட்டுள்ளன; குறிப்பாக தமிழ் மற்றும் ஆன்லைன் விண்ணப்பத்தின் மொழிகள் உறுதி செய்யப்படவில்லை."
+    },
+    "status": {
+      "en": "The FAQ describes SMS status updates and a grievance section for delays. For rejection, review the stated reasons and correct them before reapplying; do not assume approval after registration.",
+      "ta": "FAQ SMS நிலைத் தகவல்கள், தாமதத்துக்கான குறைதீர்ப்புப் பகுதியைக் கூறுகிறது. நிராகரிப்பில் கூறிய காரணங்களைச் சரிசெய்த பின் மீண்டும் விண்ணப்பிக்கவும்; பதிவை ஒப்புதலாகக் கருத வேண்டாம்."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "A loan must be repaid on the bank’s sanction terms. The FAQ describes a three-year subsidy lock-in and adjustment after positive physical verification; current interest and repayment schedule must come from the financing bank.",
+      "ta": "வங்கியின் ஒப்புதல் நிபந்தனைகளின்படி கடன் திருப்பிச் செலுத்தப்பட வேண்டும். FAQ மூன்றாண்டு மானிய அடைப்பு, சாதகமான நேரடி சரிபார்ப்புக்குப் பின் சரிசெய்தலைக் கூறுகிறது; தற்போதைய வட்டி, தவணை விவரங்களை வங்கியில் பெறவும்."
+    },
+    "deadline": {
+      "kind": "unavailable",
+      "text": {
+        "en": "Deadline information currently unavailable.",
+        "ta": "கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://pmegp.msme.gov.in/Home/FAQ",
+      "sourceTitle": {
+        "en": "Ministry of MSME – PMEGP FAQ",
+        "ta": "Ministry of MSME – PMEGP FAQ"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://pmegp.msme.gov.in/Home/FAQ",
+    "sourceExcerpt": "Frequently Asked Questions(FAQ)\n\n\n## 1 : What is the PMEGP scheme?\n\nPMEGP (Prime Minister's Employment Generation Program) launched by Ministry of Micro Small and Medium Enterprises for generating employment opportunities primarily in rural areas by assisting prospective entrepreneurs in setting up new micro enterprises in the non-farm sector. The maximum loan amount is ₹50 lakhs for manufacturing projects and ₹20 lakhs for service projects.\n\n\n## 2 : Who is the target beneficiary of the Scheme?\n\nIndividuals, who are planning to start up a new viable micro enterprise in non-form sector except activities prohibited by local Government/Authorities and in the negative list of the scheme guidelines.\n\n\n## 3 : What are the eligibility criteria of the PMEGP scheme?\n\n• Any individual, above 18 years of age\n\n• There will be no income ceiling for assistance for setting up projects under PMEGP.\n\n• For setting up of project costing above Rs.10 lakhs in the Manufacturing sector and above Rs. 5 lakhs in the Business /Service sector, the beneficiaries should possess at least VIII standard pass educational qualification.\n\n• Assistance under the scheme is available only for new projects sanctioned specifically under the PMEGP.\n\n• Existing Units (including the units under PMRY, MUDRA, REGP or any other scheme of Government of India or State Government) and the units that have already availed Government Subsidy under any other scheme of Government of India or State Government are not eligible.\n\n• Also, other eligibility conditions as mentioned in the PMEGP Guidelines.\n\n\n## 4 : How can I apply for PMEGP online?\n\nYou can apply through the PMEGP portal by registering /filling out the online application form with the required documents. Also, Offline PMEGP applications can be downloaded in regional languages and shall be submitted to the nearest Implementing Agency.\n\n\n## 5 : How can I find support or help during the application?\n\nYou can contact the designated support desk on the PMEGP portal or can also visit the nearest State Offices of KVIC, State Khadi and Village Industries Boards (KVIBs), District Industries Centers (DICs) for assistance.\n\n\n## 6 : What documents do I need to submit?\n\nThe beneficiaries need to submit Photo, Aadhaar, PAN, mobile number, bank details, educational qualifications details and the below mentioned documents for the registration.\n\n• Caste Certificate\n\n• Special Category Certificate, wherever required.\n\n• Rural Area certificate\n\n• Detail Project Report (DPR)\n\n• Education/ EDP/Skill Development training certificate\n\n• Any other applicable document: The beneficiary may be required to provide additional document or information as per the requirement prescribed by the MoMSME.\n\n\n## 7 : Can I choose the Implementing Agency through which my application will be processed?\n\nYes, you must select the Implementing Agency from the given select list, while filling out the application. The Implementing Agencies are:\n\n• Khadi and Village Industries Commission (KVIC)\n\n• District Industries Centers (DIC)\n\n• State Khadi and Village Industries Board (KVIB)\n\n• COIR Board, for coir related activities only.\n\n\n## 8 : What is a Detailed Project Report (DPR)?\n\nA DPR outlines your business plan, including costs, operational strategies, and financial projections, which is essential for loan approval. Sample DPRs can be downloaded from the PMEGP Portal.\n\n\n## 9 : What is Margin Money (MM)? How much margin money subsidy can I get under PMEGP?\n\nMargin Money is a subsidy provided as a percentage of the total project cost. It reduces your apparent loan amount. Subsidy varies from 15% to 35% based on location and the applicant's category (e.g., general, SC/ST).\n\n| Categories of beneficiaries under PMEGP (for setting up of new enterprises) | Beneficiary's contribution (of project cost) | Rate of Subsidy (of project cost) |\n| --- | --- | --- |\n| Area (location of project/unit) |  | Urban | Rural |\n| --- | --- | --- | --- |\n| General Category | 10% | 15% | 25% |\n| Special Category (including SC, ST, OBC, Minorities, Women, Ex-Servicemen, Trans genders, Differently abled, NER, Aspirational Districts, Hill and Border areas (as notified by the Government) etc. | 05% | 25% | 35% |\n\n## 10 : What is the definition of Family in PMEGP Scheme and how many members of a family can apply for the benefit?\n\n• The 'family' includes self and spouse.\n\n• Only one member of a family can apply for loan under PMEGP Scheme.\n\n\n## 11 : Can I choose my Primary Financing Bank?\n\nYes, you can select your preferred bank for processing your PMEGP loan application. You will be given the option to select an alternate bank as well.\n\n\n## 12 : What is CGTMSE, and how does it benefit me?\n\nCGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises) is a scheme launched by MSME. It provides guarantees to banks for collateral-free loans, reducing your financial risk.\n\n\n## 13 : Whether existing unit can avail funds under PMEGP?\n\nNo, Only the new units are eligible except for 2nd Loan for existing (PMEGP/REGP/MUDRA) units.\n\n\n## 14 : What is EDP Training?\n\n• EDP (Entrepreneurship Development Program), is a dedicated training program, to equip the applicants with essential skills for managing their businesses effectively and successfully.\n\n• The duration of the training would be for at least 5 days for projects with project cost up to Rs. 5 lakhs and for project with cost above Rs. 5 lakhs, the duration of EDP would be at least 10 days.\n\n\n## 15 : Is the EDP training mandatory?\n\nYes. The EDP training is mandatory for the applicants with a project cost above 2 Lakhs. The training should be completed before releasing of loan by the Banks. EDP training is not mandatory for projects up to Rs. 2 Lakh. However, the Applicant need not wait for the sanction of loan but can undertake EDP training at any time after submission of the application form in consultation with State offices of KVIC on payment of EDP charges.\n\n\n## 16 : Where are training centers available to undertake EDP?\n\nList of EDP training centers including 582 training centers of RSETI/RUDSETIS are available on the PMEGP website.\n\n\n## 17 : Can a project be financed jointly from two different sources (Banks/Financial Institutions)?\n\nNo, a project cannot be financed jointly from two different sources (Banks/Financial Institutions).\n\n\n## 18 : What are the components of Project cost? Whether the cost of land can be included or not?\n\ni. Following 3 are the components of the project Cost:\n\n• Capital Expenditure\n\n• Working Capital\n\n• Beneficiary contribution (10% of project cost for General Category and 5% for the Special category)\n\nii. No, cost of land can be included in the project cost.\n\n\n## 19 : How does the loan appraisal process work?\n\nBanks assess your project feasibility, business viability, and financial credibility during the loan appraisal process.\n\n\n## 20 : How do I know if my application is successful or rejected?\n\nYou will receive an SMS to your registered mobile number with the status of your application. If your application is rejected, you can address the issues mentioned and reapply after making necessary corrections.\n\n\n## 21 : How is my application processed?\n\n• After successfully submitting your application, it will be forwarded to your preferred Implementation Agency.\n\n• Upon meeting the satisfactory score on your application Score card (the score will be calculated based on the information entered in the application form), the application will be forwarded to your preferred Bank.\n\n• The Bank will appraise the projects and take their own credit decision based on the Project's viability. Once approved by bank, then Margin Money(MM) Claim will be forwarded to KVIC.\n\n• KVIC will verify and validate the Margin Money claims and forward to the Nodal Bank for onward releasing of the Margin Money to the Financing Bank.\n\n\n## 22 : Do I need to give any collateral to avail loan facility under this scheme?\n\nNo collateral is required for loans up to Rs.20 lakhs, as per the RBI guidelines.\n\n\n## 23 : If there is a delay in sanctioning of loan by Banks, where do I register my grievances?\n\nIn case of delay in sanctioning of loan by Banks, you can file a complaint on grievance section of the portal, which shall be processed by the concerned Implementing Agency. The nodal officers of the concerned implementing agency shall take immediate necessary action to resolve the issue in consultation with the lead bank manager.\n\n\n## 24 : What needs to be done after my loan got sanctioned?\n\nYou need to deposit your own contribution and copy of EDP training certificate with photo and Aadhaar number to the Financing Bank within 30 working days of receiving the communication of your sanction of loan. EDP certificate shall also be uploaded by the training institute.\n\n\n## 25 : What is the lock in period for government subsidy? Is there any interest charged on the Margin Money kept in TDR/SRF?\n\n3 years: The lock-in period for MM subsidy is defined as 3 years, which shall commence from the date of release of first instalment by the financing bank. The subsidy will be adjusted in the loan account of the beneficiary after completion of lock in period based on positive report of the physical verification.\n\nNo interest will be charged by the bank during the lock-in period on the corresponding amount of TDR/SRF out of the total loan amount released to the beneficiary."
+  },
+  {
+    "id": "mudra",
+    "category": "business",
+    "name": {
+      "en": "Pradhan Mantri Mudra Yojana",
+      "ta": "பிரதமர் முத்ரா கடன் திட்டம்"
+    },
+    "department": {
+      "en": "Ministry of Finance / MUDRA",
+      "ta": "நிதி அமைச்சகம் / MUDRA"
+    },
+    "keywords": "mudra loan shop small business kadai kadan கடை கடன் முத்ரா வணிகம்",
+    "purpose": {
+      "en": "Loans for small non-farm businesses through banks.",
+      "ta": "வங்கிகள் மூலம் சிறு வணிகங்களுக்குக் கடன்."
+    },
+    "benefits": {
+      "en": [
+        "Collateral-free institutional credit for micro-enterprises",
+        "Shishu up to ₹50,000; Kishore above ₹50,000 to ₹5 lakh; Tarun above ₹5 lakh to ₹10 lakh",
+        "Tarun Plus above ₹10 lakh to ₹20 lakh only for entrepreneurs who successfully repaid a prior Tarun loan"
+      ],
+      "ta": [
+        "சிறுதொழில்களுக்கு பிணையற்ற நிறுவனக் கடன்",
+        "சிசு ₹50,000 வரை; கிஷோர் ₹50,000-க்கு மேல் ₹5 லட்சம் வரை; தருண் ₹5 லட்சத்துக்கு மேல் ₹10 லட்சம் வரை",
+        "முந்தைய தருண் கடனை வெற்றிகரமாகத் திருப்பிச் செலுத்தியவர்களுக்கு மட்டும் தருண் பிளஸ் ₹10 லட்சத்துக்கு மேல் ₹20 லட்சம் வரை"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Micro-enterprises in non-agricultural activities, including allied activities such as poultry, dairy and beekeeping",
+        "Lending institution appraises the business; Tarun Plus requires successful repayment of a previous Tarun loan"
+      ],
+      "ta": [
+        "வேளாண்மை அல்லாத சிறுதொழில்கள்; கோழி, பால், தேனீ வளர்ப்பு போன்ற துணைச் செயல்களும் சேரும்",
+        "கடன் நிறுவனம் தொழிலை மதிப்பிடும்; தருண் பிளஸுக்கு முந்தைய தருண் கடன் திருப்பிச் செலுத்தல் தேவை"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "This is a loan, not a subsidy or guaranteed benefit",
+        "The checked DFS page does not specify universal interest, repayment, age or document requirements; lender rules apply"
+      ],
+      "ta": [
+        "இது கடன்; மானியம் அல்லது உறுதியான நன்மை அல்ல",
+        "படிக்கப்பட்ட DFS பக்கம் பொதுவான வட்டி, தவணை, வயது, ஆவண விதிகளைக் குறிப்பிடவில்லை; கடன் நிறுவன விதிகள் பொருந்தும்"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "This official source does not publish this information. Ask the scheme department before applying."
+      ],
+      "ta": [
+        "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Read the Ministry of Finance page and identify the category matching your business credit need.",
+        "Approach a member lending institution listed in the source (bank, eligible NBFC or MFI). Ask for the PMMY application and current business/KYC checklist.",
+        "Provide only the documents requested by that lender, discuss loan purpose, interest and repayment, and submit through its authorised channel.",
+        "Keep the acknowledgement; follow up with the lender for appraisal and sanction conditions. This app cannot submit or approve the loan."
+      ],
+      "ta": [
+        "நிதி அமைச்சகப் பக்கத்தில் உங்கள் தொழில் கடனுக்கு ஏற்ற பிரிவைப் பார்க்கவும்.",
+        "ஆதாரத்தில் உள்ள உறுப்பினர் கடன் நிறுவனத்தை (வங்கி, தகுதியான NBFC/MFI) அணுகி PMMY விண்ணப்பம், தற்போதைய தொழில்/KYC பட்டியலைக் கேளுங்கள்.",
+        "அந்த நிறுவனம் கேட்கும் ஆவணங்களை மட்டும் வழங்கி நோக்கம், வட்டி, தவணையை விவாதித்து அங்கீகரிக்கப்பட்ட வழியில் சமர்ப்பிக்கவும்.",
+        "ரசீதைச் சேமித்து மதிப்பீடு, ஒப்புதல் நிபந்தனைகளுக்கு நிறுவனத்தைத் தொடர்புகொள்ளவும். இச்செயலி கடனைச் சமர்ப்பிக்கவோ ஒப்புதலளிக்கவோ முடியாது."
+      ]
+    },
+    "overview": {
+      "en": "Loans for small non-farm businesses through banks.",
+      "ta": "வங்கிகள் மூலம் சிறு வணிகங்களுக்குக் கடன்."
+    },
+    "whoShouldApply": {
+      "en": "Micro-enterprises in non-agricultural activities, including allied activities such as poultry, dairy and beekeeping Lending institution appraises the business; Tarun Plus requires successful repayment of a previous Tarun loan",
+      "ta": "வேளாண்மை அல்லாத சிறுதொழில்கள்; கோழி, பால், தேனீ வளர்ப்பு போன்ற துணைச் செயல்களும் சேரும் கடன் நிறுவனம் தொழிலை மதிப்பிடும்; தருண் பிளஸுக்கு முந்தைய தருண் கடன் திருப்பிச் செலுத்தல் தேவை"
+    },
+    "online": {
+      "en": "The verified DFS page explains PMMY but is not an application form. Online applications depend on the chosen lending institution; a universal registration/upload route has not been verified.",
+      "ta": "உறுதி செய்யப்பட்ட DFS பக்கம் PMMY-ஐ விளக்குகிறது; விண்ணப்பப் படிவம் அல்ல. ஆன்லைன் விண்ணப்பம் தேர்ந்தெடுத்த கடன் நிறுவனத்தைப் பொறுத்தது; பொதுவான பதிவு/பதிவேற்ற முறை உறுதி செய்யப்படவில்லை."
+    },
+    "offline": {
+      "en": "Ask a participating lending institution for its PMMY form and document checklist, then complete the lender’s appraisal process. Do not assume a standard document list applies to every lender.",
+      "ta": "பங்கேற்கும் கடன் நிறுவனத்தில் PMMY படிவம், ஆவணப் பட்டியலைப் பெற்று அதன் மதிப்பீட்டு முறையை முடிக்கவும். அனைத்து நிறுவனங்களுக்கும் ஒரே பட்டியல் எனக் கருத வேண்டாம்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "Term-loan and working-capital needs can both be financed. No current universal interest rate or repayment period was verified; obtain a written offer, total charges and instalment schedule from the lender.",
+      "ta": "நீண்டகாலக் கடன், நடைமுறை மூலதனத் தேவைகள் இரண்டுக்கும் நிதி கிடைக்கலாம். பொதுவான தற்போதைய வட்டி அல்லது தவணைக் காலம் உறுதி செய்யப்படவில்லை; எழுத்துப்பூர்வ சலுகை, மொத்தக் கட்டணம், தவணை அட்டவணையை நிறுவனத்தில் பெறவும்."
+    },
+    "deadline": {
+      "kind": "unavailable",
+      "text": {
+        "en": "Deadline information currently unavailable.",
+        "ta": "கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+      "sourceTitle": {
+        "en": "Department of Financial Services – PMMY",
+        "ta": "Department of Financial Services – PMMY"
+      },
+      "note": {
+        "en": "The MUDRA website was not reachable during this check. This verified Ministry of Finance page is an information alternative, not a loan application.",
+        "ta": "இச்சரிபார்ப்பில் MUDRA தளத்தை அணுக முடியவில்லை. உறுதி செய்யப்பட்ட நிதி அமைச்சகப் பக்கம் தகவலுக்கான மாற்று; கடன் விண்ணப்பம் அல்ல."
+      }
+    },
+    "url": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+    "sourceExcerpt": "[Skip to main content](https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy#main-content)\n\n![Offerings Breadcrumb Banner](https://financialservices.gov.in/sites/default/files/2026-01/02-Offerings-Inner-Banner.jpg)\n\n- [Home](https://financialservices.gov.in/)\n\n# Pradhan Mantri MUDRA Yojana (PMMY)\n\n**Pradhan Mantri MUDRA Yojana (PMMY)**\n\nPradhan Mantri MUDRA Yojana (PMMY) was launched on 08.04.2015 with the objective of providing access to institutional collateral free credit to micro enterprises.\n\n**Features:**\n\n- Purposes: Non-agricultural, including activities allied to agriculture such as poultry, dairy, beekeeping etc. Term loan and working capital requirements can both be met;\n-     Categories:\n  - Shishu – upto Rs.50,000;\n  - Kishore– Above Rs.50,000 and upto Rs.5 lakh;\n  - Tarun- Above Rs.5 lakh and upto Rs.10 lakh; and<\n  - Tarun Plus- Above Rs.10 lakh and upto Rs.20 lakh (for those entrepreneurs who have availed and successfully repaid previous loans under the ‘Tarun’ Category w.e.f 24.10.2024).\n- Member Lending Institutions (MLIs): Public Sector Banks (PSBs), Private Sector Banks, Foreign Banks, Regional Rural Banks, Small Finance Banks, Non-Banking Financial Companies (NBFCs), Micro Finance Institutions (MFIs) and NBFC- MFIs;\n- Collateral not required.\n\n**Progress under MUDRA (as on 28.02.2025 since launch of scheme)**\n\nTotal accounts sanctioned :  52.07 crore\n\nTotal Sanctioned Amount  :  Rs. 33.19 lakh crore\n\nTotal Disbursed Amount    :  Rs. 32.40 lakh crore\n\n[View Website](https://www.mudra.org.in/)\n\n## Rate this translation\n\nDo you like to give feedback\n\nSubmit"
+  },
+  {
+    "id": "nsap-widow",
+    "category": "singleParent",
+    "name": {
+      "en": "Indira Gandhi National Widow Pension (NSAP)",
+      "ta": "இந்திரா காந்தி தேசிய விதவை ஓய்வூதியம் (NSAP)"
+    },
+    "department": {
+      "en": "Ministry of Rural Development / TN Revenue Department",
+      "ta": "ஊரக வளர்ச்சி அமைச்சகம் / தமிழ்நாடு வருவாய்த் துறை"
+    },
+    "keywords": "widow pension single mother amma vidhavai thani petror விதவை ஓய்வூதியம் தாய் ஒற்றைப் பெற்றோர்",
+    "purpose": {
+      "en": "Monthly pension for widows from low-income households.",
+      "ta": "குறைந்த வருமானக் குடும்ப விதவைகளுக்கு மாதாந்திர ஓய்வூதியம்."
+    },
+    "benefits": {
+      "en": [
+        "Current pension amount and payment rules are unavailable from a successfully checked source"
+      ],
+      "ta": [
+        "வெற்றிகரமாகப் படிக்கப்பட்ட ஆதாரத்தில் தற்போதைய ஓய்வூதியத் தொகை, பணவிதிகள் கிடைக்கவில்லை"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Widow status alone is not a confirmed entitlement; ask the Revenue Department for the exact applicable pension and current criteria"
+      ],
+      "ta": [
+        "விதவை நிலை மட்டும் உறுதியான உரிமை அல்ல; பொருந்தும் ஓய்வூதியம், தற்போதைய விதிகளை வருவாய்த் துறையிடம் கேளுங்கள்"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Do not apply rules from a different state or from Tamil Nadu’s distinct destitute-widow pension to this scheme"
+      ],
+      "ta": [
+        "பிற மாநில விதிகள் அல்லது தமிழ்நாட்டின் தனியான ஆதரவற்ற விதவை ஓய்வூதிய விதிகளை இத்திட்டத்துக்குப் பொருத்த வேண்டாம்"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "This official source does not publish this information. Ask the scheme department before applying."
+      ],
+      "ta": [
+        "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Ask the local Revenue Department which widow-pension scheme applies to your circumstances.",
+        "Request the official eligibility rules, current amount, document checklist and authorised application channel.",
+        "Submit only after the office confirms the route, and keep its acknowledgement. Current online instructions have not been verified."
+      ],
+      "ta": [
+        "உங்கள் சூழ்நிலைக்கு பொருந்தும் விதவை ஓய்வூதியத் திட்டத்தை உள்ளூர் வருவாய்த் துறையில் கேளுங்கள்.",
+        "அதிகாரப்பூர்வ தகுதி விதிகள், தற்போதைய தொகை, ஆவணப் பட்டியல், விண்ணப்ப முறையைப் பெறவும்.",
+        "அலுவலகம் முறையை உறுதி செய்த பிறகே சமர்ப்பித்து ரசீதைச் சேமிக்கவும். தற்போதைய ஆன்லைன் வழிமுறைகள் உறுதி செய்யப்படவில்லை."
+      ]
+    },
+    "overview": {
+      "en": "A widow-pension option exists under NSAP, but its official source could not be read successfully during this check. Current Tamil Nadu eligibility, pension amount, checklist and submission route cannot be confirmed here. This is not a general pension for all single parents.",
+      "ta": "NSAP-இல் விதவை ஓய்வூதிய வாய்ப்பு உள்ளது; இச்சரிபார்ப்பில் அதிகாரப்பூர்வ ஆதாரத்தை வெற்றிகரமாகப் படிக்க முடியவில்லை. தற்போதைய தமிழ்நாடு தகுதி, தொகை, ஆவணங்கள், சமர்ப்பிப்பு முறையை இங்கு உறுதி செய்ய முடியாது. இது அனைத்து ஒற்றைப் பெற்றோருக்குமான பொதுவான ஓய்வூதியம் அல்ல."
+    },
+    "whoShouldApply": {
+      "en": "Widow status alone is not a confirmed entitlement; ask the Revenue Department for the exact applicable pension and current criteria",
+      "ta": "விதவை நிலை மட்டும் உறுதியான உரிமை அல்ல; பொருந்தும் ஓய்வூதியம், தற்போதைய விதிகளை வருவாய்த் துறையிடம் கேளுங்கள்"
+    },
+    "online": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "offline": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "deadline": {
+      "kind": "unavailable",
+      "text": {
+        "en": "Deadline information currently unavailable.",
+        "ta": "கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை."
+      }
+    },
+    "verification": {
+      "status": "unavailable",
+      "checkedAt": null,
+      "sourceUrl": null,
+      "sourceTitle": {
+        "en": "NSAP widow pension – source check unsuccessful",
+        "ta": "NSAP விதவை ஓய்வூதியம் – ஆதாரச் சரிபார்ப்பு வெற்றியடையவில்லை"
+      },
+      "note": {
+        "en": "Official website link could not be verified",
+        "ta": "அதிகாரப்பூர்வ இணையதள இணைப்பை உறுதி செய்ய முடியவில்லை"
+      }
+    },
+    "url": "",
+    "sourceExcerpt": ""
+  },
+  {
+    "id": "vatsalya",
+    "category": "singleParent",
+    "name": {
+      "en": "Mission Vatsalya – Sponsorship support",
+      "ta": "மிஷன் வாத்சல்யா – குழந்தை ஆதரவு உதவி"
+    },
+    "department": {
+      "en": "Ministry of Women and Child Development",
+      "ta": "மகளிர் மற்றும் குழந்தைகள் மேம்பாட்டு அமைச்சகம்"
+    },
+    "keywords": "child single parent sponsorship kuzhandhai pillai thani petror குழந்தை ஒற்றைப் பெற்றோர் தாய் தந்தை",
+    "purpose": {
+      "en": "Support for vulnerable children, including children of single parents in need.",
+      "ta": "தேவையுள்ள ஒற்றைப் பெற்றோரின் குழந்தைகள் உட்பட பாதிக்கப்படக்கூடிய குழந்தைகளுக்கு ஆதரவு."
+    },
+    "benefits": {
+      "en": [
+        "Family-based care and protection support for children in difficult circumstances",
+        "A current sponsorship amount is not confirmed by the checked page"
+      ],
+      "ta": [
+        "சிரமமான சூழலில் உள்ள குழந்தைகளுக்குக் குடும்பப் பராமரிப்பு, பாதுகாப்பு ஆதரவு",
+        "படிக்கப்பட்ட பக்கம் தற்போதைய நிதியுதவித் தொகையை உறுதி செய்யவில்லை"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Children in difficult circumstances assessed under the child-protection system",
+        "Being a single parent does not automatically qualify a family; the checked page does not give complete income/age criteria"
+      ],
+      "ta": [
+        "குழந்தைப் பாதுகாப்பு அமைப்பால் மதிப்பிடப்படும் சிரமமான சூழலில் உள்ள குழந்தைகள்",
+        "ஒற்றைப் பெற்றோர் என்பதால் தானாகத் தகுதி இல்லை; முழு வருமானம்/வயது விதிகள் படிக்கப்பட்ட பக்கத்தில் இல்லை"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Assessment and the applicable child-protection rules govern support; no automatic sponsorship entitlement"
+      ],
+      "ta": [
+        "மதிப்பீடு, பொருந்தும் குழந்தைப் பாதுகாப்பு விதிகள் ஆதரவை நிர்ணயிக்கும்; தானாக நிதியுதவி உரிமை இல்லை"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "This official source does not publish this information. Ask the scheme department before applying."
+      ],
+      "ta": [
+        "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Read the official Mission Vatsalya brief.",
+        "Ask the district child-protection office about sponsorship support and the currently applicable eligibility assessment.",
+        "Request its official form, checklist and submission/acknowledgement process. The checked page does not confirm an online self-application or tracking facility."
+      ],
+      "ta": [
+        "அதிகாரப்பூர்வ மிஷன் வாத்சல்யா சுருக்கத்தைப் படிக்கவும்.",
+        "மாவட்ட குழந்தைப் பாதுகாப்பு அலுவலகத்தில் நிதியுதவி, தற்போதைய தகுதி மதிப்பீட்டைப் பற்றி கேளுங்கள்.",
+        "அதிகாரப்பூர்வ படிவம், ஆவணப் பட்டியல், சமர்ப்பிப்பு/ரசீது முறையைப் பெறவும். படிக்கப்பட்ட பக்கம் ஆன்லைன் சுயவிண்ணப்பம் அல்லது நிலை வசதியை உறுதி செய்யவில்லை."
+      ]
+    },
+    "overview": {
+      "en": "Mission Vatsalya strengthens child protection and promotes family-based non-institutional care for children in difficult circumstances. The checked ministry institute page explains the purpose, but not a complete sponsorship application checklist or a current payment amount.",
+      "ta": "மிஷன் வாத்சல்யா குழந்தைப் பாதுகாப்பை வலுப்படுத்தி சிரமமான சூழலில் உள்ள குழந்தைகளுக்குக் குடும்ப அடிப்படையிலான பராமரிப்பை ஊக்குவிக்கிறது. படிக்கப்பட்ட அமைச்சக நிறுவனப் பக்கம் நோக்கத்தை விளக்குகிறது; முழு நிதியுதவி விண்ணப்பப் பட்டியல் அல்லது தற்போதைய தொகை இல்லை."
+    },
+    "whoShouldApply": {
+      "en": "Children in difficult circumstances assessed under the child-protection system Being a single parent does not automatically qualify a family; the checked page does not give complete income/age criteria",
+      "ta": "குழந்தைப் பாதுகாப்பு அமைப்பால் மதிப்பிடப்படும் சிரமமான சூழலில் உள்ள குழந்தைகள் ஒற்றைப் பெற்றோர் என்பதால் தானாகத் தகுதி இல்லை; முழு வருமானம்/வயது விதிகள் படிக்கப்பட்ட பக்கத்தில் இல்லை"
+    },
+    "online": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "offline": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "deadline": {
+      "kind": "unavailable",
+      "text": {
+        "en": "Deadline information currently unavailable.",
+        "ta": "கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://www.spniwcd.wcd.gov.in/detail-mission-vatsalya",
+      "sourceTitle": {
+        "en": "SPNIWCD – Mission Vatsalya",
+        "ta": "SPNIWCD – Mission Vatsalya"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://www.spniwcd.wcd.gov.in/detail-mission-vatsalya",
+    "sourceExcerpt": "### Brief\n\nMission Vatsalya is a roadmap to achieve development and child protection\npriorities aligned with the Sustainable Development Goals (SDGs). It lays\nemphasis on\nchild rights, advocacy and awareness along with strengthening of the juvenile\njustice\ncare and protection system with the motto to 'leave no child behind'.\n\nTo secure a healthy & happy childhood for each and every child in India,\nensure opportunities to enable them to discover their full potential and assist\nthem in\nflourishing in all respects, in a sustained manner. Mission Vatsalya promotes\nfamily based non-institutional care of children in difficult circumstances based\non the principle\nof institutionalization of children as a measure of last resort.\n\nTo foster a sensitive, supportive, and synchronized ecosystem for children as\nthey transit different ages and stages of their development. This is envisaged\nto be\ndone by strengthening the institutional framework of child welfare and\nprotection\ncommittees and the Statutory and Service delivery structures in all districts of\nthe\ncountry. While children in difficult circumstances are to be addressed by the\nStatutory\nand Service Delivery Structures, equal emphasis is to be given to issues around\nchild\nwelfare and protection at the community level integrated with the local\ndevelopment\nplans and corresponding budgets.\n\n"
+  },
+  {
+    "id": "pm-kisan",
+    "category": "farmers",
+    "name": {
+      "en": "PM-KISAN",
+      "ta": "பிஎம்-கிசான் (PM-KISAN)"
+    },
+    "department": {
+      "en": "Ministry of Agriculture & Farmers Welfare",
+      "ta": "வேளாண்மை மற்றும் விவசாயிகள் நல அமைச்சகம்"
+    },
+    "keywords": "farmer kisan agriculture vivasayi vivasayam nilam விவசாயி விவசாயம் கிசான் நிலம்",
+    "purpose": {
+      "en": "Income support for land-holding farmer families.",
+      "ta": "நிலம் வைத்திருக்கும் விவசாயக் குடும்பங்களுக்கு வருமான ஆதரவு."
+    },
+    "benefits": {
+      "en": [
+        "₹6,000 per eligible family per year in three instalments of ₹2,000, as stated in the official FAQ"
+      ],
+      "ta": [
+        "அதிகாரப்பூர்வ FAQ படி தகுதியுள்ள குடும்பத்துக்கு ஆண்டுக்கு ₹6,000; ₹2,000 வீதம் மூன்று தவணைகள்"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Landholding farmer families with cultivable land in their own names, subject to exclusions",
+        "Family means husband, wife and minor children; State/UT verifies the land and eligibility"
+      ],
+      "ta": [
+        "விலக்குகளுக்கு உட்பட்டு தங்கள் பெயரில் பயிரிடத்தக்க நிலம் உள்ள விவசாயக் குடும்பங்கள்",
+        "குடும்பம் என்பது கணவன், மனைவி, சிறுவர் குழந்தைகள்; மாநிலம் நிலம்/தகுதியைச் சரிபார்க்கும்"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Tenant farming without land in the family’s name is not eligible under the checked FAQ",
+        "Institutional landholders, income-tax-paying families, specified public-office holders, government employees (with stated exceptions), higher-pension recipients and practising registered professionals have exclusions",
+        "The FAQ contains historical cut-off rules; ask the department about current land-transfer cases rather than applying an old cut-off automatically"
+      ],
+      "ta": [
+        "படிக்கப்பட்ட FAQ-இல் குடும்பப் பெயரில் நிலமில்லாத குத்தகை விவசாயத்துக்கு தகுதி இல்லை",
+        "நிறுவன நிலமுடையோர், வரி செலுத்தும் குடும்பம், குறிப்பிடப்பட்ட பதவியாளர்கள், அரசு ஊழியர்கள் (விதிவிலக்குகளுடன்), அதிக ஓய்வூதியம் பெறுவோர், பதிவு செய்யப்பட்ட தொழில்முறைப் பணியாளர்களுக்கு விலக்குகள் உள்ளன",
+        "FAQ-இல் பழைய தேதிவிதிகள் உள்ளன; தற்போதைய நிலமாற்ற வழக்குகளைத் துறையிடம் கேட்கவும்; பழைய தேதியைத் தானாகப் பொருத்த வேண்டாம்"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "Aadhaar, bank account and IFSC details entered only on the official application",
+        "Landholding details consistent with State/UT records; personal/category details requested by the form",
+        "Mobile number for official updates and current e-KYC process"
+      ],
+      "ta": [
+        "ஆதார், வங்கிக் கணக்கு, IFSC விவரங்களை அதிகாரப்பூர்வ விண்ணப்பத்தில் மட்டும் உள்ளிடவும்",
+        "மாநில நில ஆவணங்களுக்கு பொருந்தும் நில விவரங்கள்; படிவம் கேட்கும் தனிநபர்/பிரிவு விவரங்கள்",
+        "அதிகாரப்பூர்வ தகவல், தற்போதைய e-KYC-க்கான மொபைல் எண்"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Open the verified PM-KISAN site and select “New Farmer Registration”.",
+        "Follow the form’s identity verification, enter the requested personal, bank and land details, and read the eligibility self-declaration before submitting.",
+        "Complete the current e-KYC instructions on the official site. Keep the registration/reference details.",
+        "The State/UT verifies the registration and land records; submission alone does not establish eligibility.",
+        "Use “Status of Self Registered Farmer/CSC Farmers” for registration progress and “Know Your Status” for beneficiary/payment information."
+      ],
+      "ta": [
+        "உறுதி செய்யப்பட்ட PM-KISAN தளத்தில் “New Farmer Registration” தேர்வு செய்யவும்.",
+        "படிவத்தின் அடையாளச் சரிபார்ப்பைப் பின்பற்றி கேட்ட தனிநபர், வங்கி, நில விவரங்களை நிரப்பி தகுதி சுயஅறிவிப்பைப் படித்துச் சமர்ப்பிக்கவும்.",
+        "அதிகாரப்பூர்வ தளத்தின் தற்போதைய e-KYC வழிமுறையை முடிக்கவும். பதிவு/குறிப்பு விவரங்களைச் சேமிக்கவும்.",
+        "மாநிலம் பதிவு, நில ஆவணங்களைச் சரிபார்க்கும்; சமர்ப்பிப்பு மட்டும் தகுதி அல்ல.",
+        "பதிவு முன்னேற்றத்துக்கு “Status of Self Registered Farmer/CSC Farmers”, பயனாளர்/பண விவரத்துக்கு “Know Your Status” பயன்படுத்தவும்."
+      ]
+    },
+    "overview": {
+      "en": "PM-KISAN provides income support to eligible landholding farmer families for agriculture, allied activities and household needs. The State/UT checks land records and exclusions before payment. Registration is not approval.",
+      "ta": "PM-KISAN தகுதியுள்ள நிலமுடைய விவசாயக் குடும்பங்களுக்கு வேளாண்மை, துணைச் செயல்கள், குடும்பத் தேவைகளுக்கான வருமான ஆதரவு வழங்குகிறது. மாநிலம் நில ஆவணங்கள், விலக்குகளைச் சரிபார்த்த பின்பே பணம் வழங்கும். பதிவு ஒப்புதல் அல்ல."
+    },
+    "whoShouldApply": {
+      "en": "Landholding farmer families with cultivable land in their own names, subject to exclusions Family means husband, wife and minor children; State/UT verifies the land and eligibility",
+      "ta": "விலக்குகளுக்கு உட்பட்டு தங்கள் பெயரில் பயிரிடத்தக்க நிலம் உள்ள விவசாயக் குடும்பங்கள் குடும்பம் என்பது கணவன், மனைவி, சிறுவர் குழந்தைகள்; மாநிலம் நிலம்/தகுதியைச் சரிபார்க்கும்"
+    },
+    "online": {
+      "en": "Open the verified PM-KISAN site and select “New Farmer Registration”. The homepage also provides edit/update and missing-information options; use the option that matches the error shown.",
+      "ta": "உறுதி செய்யப்பட்ட PM-KISAN தளத்தில் “New Farmer Registration” தேர்வு செய்யவும். முகப்பில் திருத்தம்/புதுப்பிப்பு, விடுபட்ட தகவல் தேர்வுகள் உள்ளன; காட்டப்படும் பிழைக்குப் பொருந்தும் தேர்வைப் பயன்படுத்தவும்."
+    },
+    "offline": {
+      "en": "The official FAQ allows eligible farmers to approach village revenue officials or designated State agencies with their required details. Ask the local officer which documents and current assisted-registration channel apply.",
+      "ta": "அதிகாரப்பூர்வ FAQ, விவசாயிகள் கிராம வருவாய் அலுவலர்கள் அல்லது மாநில அமைப்புகளை கேட்ட விவரங்களுடன் அணுகலாம் என்கிறது. தற்போதைய ஆவணங்கள், உதவிப் பதிவு முறையை உள்ளூர் அலுவலரிடம் கேளுங்கள்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "Use “Know Your Status” for beneficiary/payment details and “Status of Self Registered Farmer/CSC Farmers” for registration. For missing names or errors use the Helpdesk Query Form or the district grievance process.",
+      "ta": "பயனாளர்/பண விவரத்துக்கு “Know Your Status”, பதிவுக்கு “Status of Self Registered Farmer/CSC Farmers” பயன்படுத்தவும். பெயர் விடுபடுதல்/பிழைக்கு Helpdesk Query Form அல்லது மாவட்ட குறைதீர்ப்பு முறையைப் பயன்படுத்தவும்."
+    },
+    "contact": {
+      "en": "The verified homepage offers “Search your Point of Contact (POC)” and “Helpdesk – Query Form”. A current phone/email has not been independently confirmed.",
+      "ta": "உறுதி செய்யப்பட்ட முகப்பில் “Search your Point of Contact (POC)”, “Helpdesk – Query Form” உள்ளன. தற்போதைய தொலைபேசி/மின்னஞ்சல் தனியாக உறுதி செய்யப்படவில்லை."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "deadline": {
+      "kind": "unavailable",
+      "text": {
+        "en": "Deadline information currently unavailable.",
+        "ta": "கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://pmkisan.gov.in/",
+      "sourceTitle": {
+        "en": "PM-KISAN – Ministry of Agriculture",
+        "ta": "PM-KISAN – Ministry of Agriculture"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://pmkisan.gov.in/",
+    "sourceExcerpt": "![Pradhan Mantri Kisan Samman Nidhi](https://pmkisan.gov.in/new_images/PMKisantwentyfortyinstallment.jpg)\n\n![Pradhan Mantri Kisan Samman Nidhi](https://pmkisan.gov.in/new_images/BhartInnovates.jpg)\n\n![Pradhan Mantri Kisan Samman Nidhi](https://pmkisan.gov.in/new_images/PradhanMantriKisanSammanNidhiInugrate.jpg)\n\n![Pradhan Mantri Kisan Samman Nidhi](https://pmkisan.gov.in/new_images/PradhanMantriKisanSammanNidhi.jpg)\n\n![Pradhan Mantri Kisan Samman Nidhi](https://pmkisan.gov.in/new_images/JanjatiyaGauravDiwas.jpg)\n\n![Pradhan Mantri Kisan Samman Nidhi](https://pmkisan.gov.in/new_images/SabkaSathSabkaVikasSabkaViswas.jpg)\n\n- [New Farmer Registration](https://pmkisan.gov.in/RegistrationFormupdated.aspx)\n- [Know Your Status](https://pmkisan.gov.in/BeneficiaryStatus_New.aspx)\n\n[The Hon’ble Prime Minister has released the 24th installment of the PM-Kisan on 30th October 2026 from Banaskantha, Gujarat.](https://pmevents.mygov.in/en/home/)\n\neKYC is MANDATORY for PMKISAN Registered Farmers. Biometric-based eKYC option is now available for CSC VLE Logins, PM-KISAN Mobile Application and State Authorized User Logins.\n\n### Important Note:\n\n- The Department has identified certain suspected cases that may fall under the exclusion criteria outlined in the PM-KISAN scheme guidelines. These include, for example:\n- (i) Farmers who acquired land ownership after 01-02-2019,\n- (ii) Cases where more than one family member is receiving benefits (e.g., both husband and wife, an adult member and minor, etc.).\n\n- The benefits for such cases have been temporarily withheld till physical verification is completed.\n\n- Farmers are requested to check their eligibility status on Know Your Status (KYS) of PM KISAN website/ mobile app or Kisan eMitra chatbot for further details.\n\nPeriod Wise Number of Farmers Benefited\n\n- 9,39,06,354AUG-NOV 2026-27\n- 9,57,71,839APR-JUL 2026-27\n- 9,45,85,174DEC-MAR 2025-26\n- 9,38,03,991AUG-NOV 2025-26\n- 10,42,76,560APR-JUL 2025-26\n- 10,06,85,615DEC-MAR 2024-25\n- 9,59,28,628AUG-NOV 2024-25\n- 10,52,86,693APR-JUL 2024-25\n- 11,54,63,366DEC-MAR 2023-24\n- 9,07,98,772AUG-NOV 2023-24\n- 9,60,21,833APR-JUL 2023-24\n- 8,82,56,611DEC-MAR 2022-23\n- 9,02,16,309AUG-NOV 2022-23\n- 11,31,00,106APR-JUL 2022-23\n- 11,17,19,753DEC-MAR 2021-22\n- 11,19,81,314AUG-NOV 2021-22\n- 11,20,88,588APR-JUL 2021-22\n- 10,23,75,750DEC-MAR 2020-21\n- 10,23,81,671AUG-NOV 2020-21\n- 10,49,47,462APR-JUL 2020-21\n- 8,97,15,025DEC-MAR 2019-20\n- 8,76,35,819AUG-NOV 2019-20\n- 6,63,60,092APR-JUL 2019-20\n- 3,16,21,757DEC-MAR 2018-19\n\nPayment Success\n\nFarmers Corner\n\n- [New Farmer Registration](https://pmkisan.gov.in/RegistrationFormupdated.aspx)\n- [Edit / Update Self Registration](https://pmkisan.gov.in/SearchSelfRegisterfarmerDetailsnewUpdated.aspx)\n- [Status of Self Registered Farmer/ CSC Farmers](https://pmkisan.gov.in/FarmerStatus.aspx)\n- [Update Missing Information](https://pmkisan.gov.in/SearchBeneficiaryInformationUpdate.aspx)\n- [Know Your Status](https://pmkisan.gov.in/BeneficiaryStatus_New.aspx)\n- [Update Mobile Number](https://pmkisan.gov.in/MobileUpdation_Pub.aspx)\n- [![NIC Logo](https://pmkisan.gov.in/new_images/rupeerefund.png)Online Refund](https://pmkisan.gov.in/Recovery_Public.aspx)\n- [Voluntary Surrender of PM Kisan Benefits](https://pmkisan.gov.in/pmkisanbenefitsurrender.aspx)\n- [Beneficiary List](https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx)\n- [Search your Point of Contact (POC)](https://pmkisan.gov.in/SearchSNODetails.aspx)\n- [Voluntary Surrender Revocation](https://pmkisan.gov.in/Pmkisanbenefitsurrender_revocation.aspx)\n- [Surrender Revocation Status](https://pmkisan.gov.in/revocation_status.aspx)\n- [State Transfer Request](https://pmkisan.gov.in/UpdationOfAddressForIneligible.aspx)\n- [Helpdesk - Query Form](https://pmkisan.gov.in/Grievance.aspx)\n- [Download PM Kisan Mobile App](https://play.google.com/store/apps/details?id=com.nic.project.pmkisan)\n- [FAQ](https://pmkisan.gov.in/Documents/RevisedFAQ.pdf)\n- [Download KCC Form](https://pmkisan.gov.in/Documents/Kcc.pdf)\n\nUseful Links\n\n- [Financing Facility Under Agriculture Infrastructure](https://pmkisan.gov.in/Documents/Operational%20Guidelines%20of%20Financing%20Facility%20under%20Agriculture%20Infrastructure%20Fund.pdf)\n- [Campaign for Saturation of all PM KISAN beneficiaries with Kisan Credit Cards (KCC)](https://pmkisan.gov.in/Documents/finalKCCCircular.pdf)\n- [Interaction with Farmers and Release of PM-Kisan Samman Nidhi by Hon'ble Prime Ministry of India Shri Narendra Modi on 9th August 2021 12:30 PM IST](https://pmindiawebcast.nic.in/2021/9aug21.html)\n- [Interaction with Farmers and Release of PM-Kisan Samman Nidhi by Hon'ble Prime Minister of India Shri Narendra Modi on 14th May 2021 11:00 AM IST](https://pmindiawebcast.nic.in/2021/14May21.html)\n- [Webcast of Hon'ble Prime Minister's event on the occasion of the \" One Year Completion of the PM-Kisan and Distribution of Kisan Credit Cards (KCC) \"](https://webcast.gov.in/agriculture/)\n\nPM-KISAN Scheme\n\n- PM Kisan is a Central Sector scheme with 100% funding from Government of India.\n- It has become operational from 1.12.2018.\n- Under the scheme an income support of 6,000/- per year in three equal installments will be provided to all land holding farmer families.\n- Definition of family for the scheme is husband, wife and minor children.\n- State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines.\n- The fund will be directly transferred to the bank accounts of the beneficiaries.\n- There are various Exclusion Categories for the scheme.\n\nScheme Exclusion\n\nThe following categories of beneificiaries of higher economic status shall not be elligible for benefit under the scheme.\n\n1. All Institutional Land holders.\n2. Farmer families which belong to one or more of the following categories:.\n\n- Former and present holders of constitutional posts\n- Former and present Ministers/ State Ministers and former/present Members of LokSabha/ RajyaSabha/ State Legislative Assemblies/ State Legislative Councils,former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.\n- All serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n\n\n\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\n- All superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n\n\n\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\n- All Persons who paid Income Tax in last assessment year\n- Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\n\n[Bharati![Bharat Vistaarâ€“Bharati AI Chatbot](https://pmkisan.gov.in/new_images/Bharati-chatc.png)](https://chat-vistaar.da.gov.in/chat)\n# PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN)\n\n1. What is Pradhan Mantri Kisan Samman Nidhi?\n\nPradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a new Central Sector Scheme to provide income support to all landholding farmers' families in the country to supplement their financial needs for procuring various inputs related to agriculture and allied activities as well as domestic needs. Under the Scheme, the entire financial liability towards transfer of benefit to targeted beneficiaries will be borne by Government of India.\n\n2. Whether the benefits of the scheme are admissible to only Small & Marginal Farmers' (SMF) families?\n\nNo. In the beginning when the PM-Kisan Scheme was launched on 24<sup>th</sup> February, 2019, its benefits were admissible only to Small & Marginal Farmers' (SMF) families, with combined landholding up to 2 hectare. The Scheme was later on revised w.e.f. 1.6.2019 and extended to all farmer families irrespective of the size of their landholdings.\n\n3. What are the benefits of the Scheme?\n\n$$\n24^{\\pm1}\n$$\n\nUnder the PM-KISAN scheme, all landholding farmers' families shall be provided the financial benefit of Rs.6000/- per annum per family payable in three equal installments of Rs.2000/- each, every four months.\n\n4. When was the scheme launched?\n\nThe PM-Kisan Scheme was launched by the Hon'ble Prime Minister on 24<sup>th</sup> February, 2019.\n\n5. From which date the Scheme has come into effect?\n\nThe scheme takes effect from 01.12.2018.\n\n6. Who are eligible to get benefits under the Scheme?\n\n$$\n24^{t h}\n$$\n\nAll landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.\n\n7. Who are not eligible to get benefits under the Scheme? (What are the Exclusion Criteria under the Scheme?)\n\nThe following category of farmers are not eligible to get the benefits of the PM-Kisan\n\n---\n\nScheme:\n\n(a) All Institutional Land holders; and\n\n(b) Farmer families in which one or more of its members belong to following categories:-\n\n## i. Former and present holders of constitutional posts\n\nii. Former and present Ministers/ State Ministers and former/present Members of Lok Sabha/ Rajya Sabha/ State Legislative Assemblies/ State Legislative Councils, former and present Mayors of Municipal Corporations former and present Chairpersons of District Panchayats.\n\niii. All serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking Staff / Class IV/Group D employees)\n\niv. All superannuated/retired per Rs.10,000/-or more(Excluding Multi employees)\n\nsioners whose monthly pension is Tasking Staff / Class IV/Group D\n\nv. All Persons who paid Income Tax in last assessment year.\n\nvi. Professionals like Doctors, Engineers Accountants, and Architects registered with Pro out profession by undertaking practices.\n\ners, Lawyers, Chartered Professional bodies and carrying\n\n## 8. How many times the benefit will be given in a year?\n\nUnder the PM-KISAN scheme, all landholding farmers' families shall be provided the financial benefit of Rs.6000/- per annum per family payable in three equal installments of Rs.2000/- each, every four months. The period of $ 1^{\\mathrm{st}} $ installment under the scheme is from 01.12.2018 to 31.03.2019, that of $ 2^{\\mathrm{nd}} $ installment from 01.04.2019 to 31.07.2019, $ 3^{\\mathrm{rd}} $ installment from 01.08.2019 to 30.11.2019, and so on.\n\n## 9. Whether an employee of the Central/State Government / PSU / Autonomous Organization, etc., who holds cultivable land in his/her own name in villages, is eligible to get the benefit under the scheme?\n\nNo. All serving or retired officers and employees of Central / State Government Ministries/ Offices / Departments and their field units, Central or State PSEs and Attached offices / Autonomous Institutions under Government as well as regular employees of the Local Bodies are not eligible to get benefit under the scheme However, serving or retired Multi Tasking Staff (MTS) / Class IV / Group D employees are eligible to get benefit under the Scheme, provided their families are otherwise eligible and not covered under other exclusion criteria.\n\n10. Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?\n\nYes. The ambit of the scheme has been extended to cover all farmer families, irrespective of the size of their land holdings.\n\n11. What will happen if the beneficiary gives incorrect declaration for the implementation of the Scheme?\n\nIn case of incorrect declaration, the beneficiary shall be liable for recovery of transferred financial benefit and other penal actions as per law.\n\n12. What is the cutoff date for determination of eligibility of beneficiaries under the scheme?\n\nThe cut-off date for determination of eligibility of beneficiaries under the scheme is 01.02.2019 and no changes thereafter shall be considered for eligibility of benefit under the scheme for next 5 years, except transfer of land on succession in case of death of landholder.\n\n13. Whether the scheme benefits will be allowed in cases where transfer of ownership of cultivable land takes place after the cut-off date of 01.02.2019 on account of succession due to death of the landowner?\n\nYes. The Scheme benefits will be allowed in all such cases where transfer of ownership of cultivable land has taken place after the cut-off date of 01.02.2019 on account of succession due to death of the landowner.\n\n14. Whether transfer of ownership occurred between 01.12.2018 and 31.01.2019 are eligible for consideration?\n\nIn cases where transfer of ownership of cultivable land has happened between 01.12.2018 and 31.01.2019 due to any reasons such as purchase, succession, will, gift, etc., the first installment during the financial year (2018-19) shall be of proportionate amount from date of transfer till 31.03.2019 with respect to the 4 months period, provided the families are otherwise eligible as per scheme guidelines.\n\n15. Is an income tax payee farmer or his / her spouse eligible to get benefit under the scheme?\n\nNo. if any member of the family is income tax payee in last assessment year, then the family is not eligible for benefit under the scheme.\n\n16. What is the definition of ‘family’ under the Scheme?\n\nA landholder farmer’s family is defined as “a family comprising of husband, wife and minor children who own cultivable land as per the land records of the concerned State/UT”. The existing land-ownership system will be used for identification of beneficiaries for calculation of benefit.\n\n17. Is any person / farmer who is not having land holding in his / her own name, but is cultivating land owned by his / her father / forefathers is eligible to get benefit under the Scheme?\n\nNo. The land must be in his / her own name. If the land ownership has been transferred in his / her name on account of succession then he / she will be eligible.\n\n18. Is any person / farmer who is cultivating a land but is not having the land holding in his / her own name, for example tenant farmers, is eligible to get benefit under the Scheme?\n\nNo. Land holding is the sole criteria to avail the benefit under the Scheme.\n\n19. How the beneficiaries under the Scheme will be identified and shortlisted for payment of intended benefit?\n\nThe responsibility of identifying the eligible farmers’ families for benefit under the scheme is entirely of the State/UT Governments. The prevailing land-ownership system / record of land in different States/Union Territories will be used to identify the intended beneficiaries for transfer of scheme benefits.\n\n20. What is the mandatory information required to be submitted on PM-KISAN portal for the transfer of benefits?\n\nThe following information / documents are required to be furnished by the farmers for enrollment under PM-Kisan Scheme:\n\n(i) Name, Age, Gender and Category (SC/ST)\n\n(ii) Aadhaar Number [except in case of farmers in the States of Assam, Meghalaya and J&K (now UTs of J&K and Laddakh), where Aadhaar number has not been issued to most of the citizens, and therefore these States have been exempted from the requirement till 31<sup>st</sup> March, 2020. In these States / UTs, Aadhaar number shall be collected for those beneficiaries where it is available and for others alternate prescribed documents can be collected for identity verification purposes by the States/UT Governments, like Aadhaar Enrollment\n\n---\n\nNumber and / or any other prescribed documents for purposes of the identification such as Driving Licence, Voters' ID Card, NREGA Job Card, or any other identification documents issued by Central/State/UT Governments or their authorities, etc.) (iii) Bank Account Number and IFSC Code. (iv) Mobile number - though it is not mandatory but it is advised that when available it may be provided so that the information related to transfer of benefit can be communicated.\n\n21. How does a landholder farmers' family know that his / her name is included in the list of beneficiaries? The beneficiary lists would be displayed at Panchayats to ensure greater transparency and information. Further, States/UTs would notify the sanction of benefit to the beneficiary through system generated SMS. He / she can also ascertain his status through the Farmers Corner in the PM-Kisan portal.\n\n22. What is the remedy available for eligible beneficiary if his/her name is not included in the list of beneficiaries? All such farmer families whose names are not included in the list of beneficiaries can approach the District Level Grievance Redressal Monitoring Committee in their Districts for inclusion of their names in the beneficiary list. Further, the Government has created an exclusive Farmers' Corner in the PM-KISAN web-portal www.pmkisan.gov.in giving the following facilities to the farmers through three separate options / links: (i) New Farmer's Registration - Through this link, the farmers can submit their details online. The online Form has certain mandatory fields as well self-declaration regarding the eligibility. Once the Form is filled in and submitted successfully by the farmer, the same is forwarded by an automated process to the State Nodal Officer (SNO) for verification. The SNO verifies the details filled in by the farmer and uploads the verified data on the PM-KISAN portal. Thereafter the data is processed through an established system for payment. (ii) Edit Aadhaar details - Through this link the farmer can edit his/her name himself/ herself as per details in the Aadhaar Card. The edited name then gets updated after authentication through the system. (iii) Beneficiary Status - Through this link, by quoting their Aadhaar Number or Bank Account Number or the registered Mobile Number, the beneficiaries can themselves ascertain the status of payment of their installments.\n\n23. In case of landholding owned by family members are spread across different revenue records in the same or different villages, districts, States, how the benefit will be transferred to the family? In such cases, the farmer's family will entitled to get the benefit at one place only. The State Nodal Officers (SNOs) will ensure that no duplicate payments are released to any family.\n\n24. If there are multiple farmers' families whose names are recorded on a single landholding whether each farmer's family is eligible to get benefit of the scheme? If so, what is the quantum of minimum financial benefit that such families will get under the scheme? Each of such farmer family would be separately eligible for the benefit under the scheme up to the extent of Rs. 6000/- provided they are otherwise eligible as per scheme guidelines.\n\n25. Will be monetary benefit under the Scheme be directly credited into beneficiary accounts? Yes. The financial benefit under the scheme shall be directly credited into bank accounts of beneficiaries.\n\n26. Whether it is compulsory for beneficiaries to give their bank account details? Yes, the beneficiaries are required to provide their bank account details along with their Aadhaar number so as to credit the financial benefit under the scheme directly into their bank accounts. No benefit can be given if bank account details have not been provided.\n\n27. Whether giving Aadhaar details is mandatory for availing benefit under the Scheme? Aadhaar number was optional and not mandatory for release of 1st installment pertaining to the period 01.12.2018 to 31.03.2019, whereas only possession of Aadhaar number was made mandatory for release of 2nd installment pertaining to the period 01.04.2019 to 31.07.2019. Further, Aadhaar seeding of beneficiaries' data was made mandatory for release of 3<sup>rd</sup> installment pertaining to the period 01.08.2019, and for subsequent installments onwards. Recently, however, Government has relaxed the mandatory requirement of Aadhaar seeding of beneficiaries' data up to 30.11.2019. This mandatory requirement of Aadhaar seeding of the beneficiaries' data would continue to applicable for release of all installments w.e.f. 01.12.2019. However, Assam, Meghalaya and Jammu & Kashmir, where Aadhaar penetration has not been much, have been given exemption from this mandatory requirement till 31.03.2020.\n\n28. Can States/UTs provide certified lists of beneficiaries on the PM KISAN\n\n---\n\nPortal in phases or in batches as and when they are finalized?\n\nYes, States/UTs can provide list of eligible beneficiaries as and when they are finalized based on the eligibility criteria in batches/phrases. The benefits will be released on regular basis based on the approved list provided by the States/UTs.\n\n29. Whether farmers in villages situated in urban areas are eligible for the benefit of the Scheme?\n\nThere is no distinction between urban and rural cultivable land under the scheme. Both are covered under t"
+  },
+  {
+    "id": "kcc",
+    "category": "farmers",
+    "name": {
+      "en": "Kisan Credit Card (KCC)",
+      "ta": "கிசான் கடன் அட்டை (KCC)"
+    },
+    "department": {
+      "en": "Ministry of Agriculture / Banks",
+      "ta": "வேளாண்மை அமைச்சகம் / வங்கிகள்"
+    },
+    "keywords": "kcc crop loan farmer kadan payir vivasaya kadan பயிர்க் கடன் விவசாயக் கடன் கிசான்",
+    "purpose": {
+      "en": "Short-term crop loans and working capital for farmers through banks.",
+      "ta": "வங்கிகள் மூலம் விவசாயிகளுக்குக் குறுகியகாலப் பயிர்க் கடன்."
+    },
+    "benefits": {
+      "en": [
+        "Crop-production credit, post-harvest and household needs, farm-asset maintenance and allied working capital",
+        "Loan limit depends on cropping pattern, acreage, local scale of finance and bank appraisal"
+      ],
+      "ta": [
+        "பயிர் உற்பத்தி, அறுவடைக்குப் பின்/குடும்பத் தேவைகள், பண்ணைச் சொத்து பராமரிப்பு, துணைச் செயல்மூலதனக் கடன்",
+        "கடன் வரம்பு பயிர்முறை, பரப்பு, உள்ளூர் நிதி அளவு, வங்கி மதிப்பீட்டைச் சாரும்"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Owner cultivators as individual or joint borrowers",
+        "Tenant farmers, oral lessees and sharecroppers",
+        "Farmer self-help/joint-liability groups including tenant farmers and sharecroppers"
+      ],
+      "ta": [
+        "தனிநபர் அல்லது கூட்டுக் கடனாளியாக சொந்த நில விவசாயிகள்",
+        "குத்தகை, வாய்மொழிக் குத்தகை, பங்கு விவசாயிகள்",
+        "குத்தகை/பங்கு விவசாயிகள் உட்பட விவசாய சுயஉதவி/கூட்டுப் பொறுப்புக் குழுக்கள்"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Loan limit depends on land and crop",
+        "Must be repaid on time"
+      ],
+      "ta": [
+        "கடன் வரம்பு நிலம், பயிரைப் பொறுத்தது",
+        "சரியான நேரத்தில் திருப்பிச் செலுத்த வேண்டும்"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "Application form and two passport-size photographs",
+        "Identity and address proof accepted by the bank",
+        "Revenue-certified landholding proof or evidence the bank accepts for the applicant’s tenancy situation",
+        "Cropping pattern with acreage and additional security/sanction documents as required by the bank"
+      ],
+      "ta": [
+        "விண்ணப்பப் படிவம், இரண்டு பாஸ்போர்ட் அளவு புகைப்படங்கள்",
+        "வங்கி ஏற்கும் அடையாளம், முகவரிச் சான்று",
+        "வருவாய்த் துறை நிலச்சான்று அல்லது விண்ணப்பதாரரின் குத்தகை நிலைக்கு வங்கி ஏற்கும் ஆதாரம்",
+        "பயிர்முறை/பரப்பு, வங்கி கேட்கும் கூடுதல் பாதுகாப்பு/ஒப்புதல் ஆவணங்கள்"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Use the official myScheme information page to read KCC rules.",
+        "If your bank offers online KCC applications, open the bank’s official site, select Kisan Credit Card and Apply. This varies by bank.",
+        "Fill the bank’s requested details, submit and save the application reference.",
+        "The bank assesses the crop/land or tenancy position, loan limit and repayment capacity; provide requested supporting documents.",
+        "Read the sanction letter, interest, repayment due dates and security conditions before accepting and using the credit."
+      ],
+      "ta": [
+        "அதிகாரப்பூர்வ myScheme தகவல் பக்கத்தில் KCC விதிகளைப் படிக்கவும்.",
+        "உங்கள் வங்கி ஆன்லைன் KCC வழங்கினால் அதன் அதிகாரப்பூர்வ தளத்தில் Kisan Credit Card, Apply தேர்வு செய்யவும்; வங்கிக்கு ஏற்ப மாறும்.",
+        "வங்கி கேட்ட விவரங்களை நிரப்பிச் சமர்ப்பித்து விண்ணப்பக் குறிப்பைச் சேமிக்கவும்.",
+        "வங்கி பயிர்/நிலம்/குத்தகை, கடன் வரம்பு, திருப்பிச் செலுத்தும் திறனை மதிப்பிடும்; கேட்ட ஆவணங்களை வழங்கவும்.",
+        "கடனை ஏற்கும் முன் ஒப்புதல் கடிதம், வட்டி, தவணைத் தேதி, பாதுகாப்பு நிபந்தனைகளைப் படிக்கவும்."
+      ]
+    },
+    "overview": {
+      "en": "Short-term crop loans and working capital for farmers through banks.",
+      "ta": "வங்கிகள் மூலம் விவசாயிகளுக்குக் குறுகியகாலப் பயிர்க் கடன்."
+    },
+    "whoShouldApply": {
+      "en": "Owner cultivators as individual or joint borrowers Tenant farmers, oral lessees and sharecroppers Farmer self-help/joint-liability groups including tenant farmers and sharecroppers",
+      "ta": "தனிநபர் அல்லது கூட்டுக் கடனாளியாக சொந்த நில விவசாயிகள் குத்தகை, வாய்மொழிக் குத்தகை, பங்கு விவசாயிகள் குத்தகை/பங்கு விவசாயிகள் உட்பட விவசாய சுயஉதவி/கூட்டுப் பொறுப்புக் குழுக்கள்"
+    },
+    "online": {
+      "en": "myScheme describes a bank-specific KCC → Apply → Submit route. It is a scheme information page, not a universal KCC application; only use a participating bank’s verified website.",
+      "ta": "myScheme வங்கி சார்ந்த KCC → Apply → Submit முறையை விளக்குகிறது. இது தகவல் பக்கம்; பொதுவான KCC விண்ணப்பம் அல்ல. பங்கேற்கும் வங்கியின் உறுதி செய்யப்பட்ட தளத்தை மட்டும் பயன்படுத்தவும்."
+    },
+    "offline": {
+      "en": "Ask your bank for its KCC application and document checklist, explaining whether you own or lease the land. Tenant eligibility must not be confused with PM-KISAN’s ownership requirement.",
+      "ta": "சொந்த நிலமா குத்தகையா என்பதை விளக்கி வங்கியில் KCC விண்ணப்பம், ஆவணப் பட்டியலைக் கேளுங்கள். குத்தகைத் தகுதியை PM-KISAN நிலஉரிமை விதியுடன் குழப்ப வேண்டாம்."
+    },
+    "applicationLanguage": {
+      "en": "Application portal language availability has not been confirmed; do not assume Tamil is supported. Ask the office or authorised centre for language assistance.",
+      "ta": "விண்ணப்பத் தளத்தின் மொழிகள் உறுதி செய்யப்படவில்லை; தமிழ் ஆதரவு இருப்பதாகக் கருத வேண்டாம். அலுவலகம் அல்லது அங்கீகரிக்கப்பட்ட மையத்தில் மொழி உதவி கேளுங்கள்."
+    },
+    "status": {
+      "en": "Keep the application reference and contact the chosen bank. No single nationwide KCC application-status login has been verified.",
+      "ta": "விண்ணப்பக் குறிப்பைச் சேமித்து தேர்ந்தெடுத்த வங்கியைத் தொடர்புகொள்ளவும். நாடு முழுவதற்குமான ஒரே KCC நிலை உள்நுழைவு உறுதி செய்யப்படவில்லை."
+    },
+    "contact": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "myScheme includes older interest/security figures. These have not been checked against a current notification and are not presented as current rates. Ask the lender for current interest, subsidy eligibility, collateral and repayment due dates in writing.",
+      "ta": "myScheme-இல் பழைய வட்டி/பாதுகாப்புத் தொகைகள் உள்ளன. தற்போதைய அறிவிப்புடன் உறுதி செய்யப்படாததால் தற்போதைய விகிதமாகக் காட்டப்படவில்லை. தற்போதைய வட்டி, மானியம், பிணை, தவணைத் தேதியை எழுத்தில் நிறுவனத்திடம் பெறவும்."
+    },
+    "deadline": {
+      "kind": "unavailable",
+      "text": {
+        "en": "Deadline information currently unavailable.",
+        "ta": "கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://www.myscheme.gov.in/schemes/kcc",
+      "sourceTitle": {
+        "en": "myScheme – Kisan Credit Card",
+        "ta": "myScheme – Kisan Credit Card"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://www.myscheme.gov.in/schemes/kcc",
+    "sourceExcerpt": "### Something went wrong. Please try again later.\n\nOk\n\n### Are you sure you want to sign out?\n\nCancelSign Out\n\nEnter scheme name to search...\n\nBack\n\n- Details\n- Benefits\n- Eligibility\n- Application Process\n- Documents Required\n- Frequently Asked Questions\n- Sources And References\n- Feedback\n\n### You're being redirected to an external website. By proceeding, your details will be shared with the relevant department.\n\nCancelOk\n\n### Your mobile number will be shared with Jan Samarth and you will be redirected to external website.\n\nCancelOk\n\n### Something went wrong. Please try again later.\n\nOk\n\n### You have already submitted an application for this scheme. You may apply again only after 30 days i.e. after\n\nOk\n\n### \\#\\#\\# You need to sign in before applying for schemes        CancelSign In                    \\#\\#\\# You're being redirected to an external website. By proceeding, your details will be shared with the relevant department.        CancelOk                    \\#\\#\\# Your mobile number will be shared with Jan Samarth and you will be redirected to external website.        CancelOk                    \\#\\#\\# Something went wrong. Please try again later.        Ok                    \\#\\#\\# You have already submitted an application for this scheme. You may apply again only after 30 days i.e. after        Ok                        \\#\\#\\# It seems you have already initiated your application earlier.To know more please visit        Cancel            \\#\\#\\# Apply Now\n\n### It seems you have already initiated your application earlier.To know more please visit\n\n### Check Eligibility\n\n## Kisan Credit Card\n\nCheck Eligibility -\n\n### Ministry Of Agriculture and Farmers Welfare\n\n# Kisan Credit Card\n\nCredit Card\n\nKisan\n\nCheck Eligibility\n\n### Details\n\nThe KCC Scheme was introduced with the objective of providing adequate and timely credit to the farmers for their agricultural operations. The Government of India provides interest subvention of 2% and Prompt Repayment Incentive of 3% to the farmers, thus making the credit available at a very subsidized rate of 4% per annum.\n\nThe scheme was further extended for the investment credit requirement of farmers viz. allied and non-farm activities in the year 2004 and further revisited in 2012 by a working Group under the Chairmanship of Shri T. M. Bhasin, CMD, Indian Bank with a view to simplify the scheme and facilitate issue of Electronic Kisan Credit Cards. The scheme provides broad guidelines to banks for operationalizing the KCC scheme. Implementing banks will have the discretion to adopt the same to suit institution/location-specific requirements.\n\n﻿\n\n**Objective / Purpose**\n\nThe Kisan Credit Card scheme aims at providing adequate and timely credit support from the banking system under a single window with the flexible and simplified procedures to the farmers for their cultivation and other needs as indicated below :\n\n1. To meet the short term credit requirements for the cultivation of crops;\n2. Post-harvest expenses;\n3. Produce marketing loan;\n4. Consumption requirements of farmer household;\n5. Working capital for maintenance of farm assets and activities allied to agriculture;\n6. Investment credit requirement for agriculture and allied activities\n\n﻿\n\n**Type of Card**\n\n- A magnetic stripe card with PIN (Personal Identification Number) with an ISO IIN (International Standards Organization International Identification Number) to enable access to all banks ATMs and micro ATMs\n- In cases where the Banks would want to utilize the centralized biometric authentication infrastructure of the UIDAI (Aadhaar authentication), debit cards with magnetic stripe and PIN with ISO IIN with biometric authentication of UIDAI can be provided.\n- Debit Cards with magnetic stripes and only biometric authentication can also be provided depending on the customer base of the bank. Till such time, UIDAI becomes widespread, if the banks want to get started without inter-operability using their existing centralized bio metric infrastructure, banks may do so.\n- Banks may choose to issue EMV (Europay, MasterCard and VISA, a global standard for the interoperation of integrated circuit cards) and RUPAY compliant chip cards with magnetic stripe and pin with ISO IIN.\n- Further, biometric authentication and smart cards may follow the common open standards prescribed by IDRBT and IBA. This will enable them to transact seamlessly with input dealers and also enable them to have the sales proceeds credited to their accounts when they sell their output at mandies, procurement centres, etc\n\n﻿\n\n**Delivery Channels :**\n\nThe following delivery channels shall be put in place to start with so that the Kisan Credit Card is used by the farmers to effectively transact their operations in their KCC account.\n\n1. Withdrawal through ATMs / Micro ATM\n2. Withdrawal through BCs using smart cards.\n3. PoS machine through input dealers\n4. Mobile Banking with IMPS capabilities / IVR\n5. Aadhaar enabled Cards\n\n﻿\n\n### Benefits\n\n**Fixation of credit limit/Loan amount**\n\n1. **The short-term limit to arrive for the first year: For farmers raising a single crop in a year:** Scale of finance for the crop (as decided by District Level Technical Committee) x Extent of area cultivated + 10% of limit towards post-harvest / household/consumption requirements + 20% of limit towards repairs and maintenance expenses of farm assets + crop insurance, PAIS & asset insurance.\n2. **Limit for second & subsequent year**: First-year limit for crop cultivation purposes arrived at as above plus 10% of the limit towards cost escalation/increase in the scale of finance for every successive year ( 2nd, 3rd, 4th and 5th year) and estimated Term loan component for the tenure of Kisan Credit Card, i.e., five years.\n3. **For farmers raising more than one crop** in a year, the limit is to be fixed as above depending upon the crops cultivated as per the proposed cropping pattern for the first year and an additional 10% of the limit towards cost escalation/increase in the scale of finance for every successive year (2nd, 3rd, 4th and 5th year). It is assumed that the farmer adopts the same cropping pattern for the remaining four years also. In case the cropping pattern adopted by the farmer is changed in the subsequent year, the limit may be reworked.\n4. **Term loans for investments** towards land development, minor irrigation, purchase of farm equipment and allied agricultural activities. The banks may fix the quantum of credit for the term and working capital limit for agricultural and allied activities, etc., based on the unit cost of the asset/s proposed to be acquired by the farmer, the allied activities already being undertaken on the farm, the bank’s judgment on repayment capacity vis-a-vis total loan burden devolving on the farmer, including existing loan obligations.\n5. **The long-term loan limit** is based on the proposed investments during the five-year period and the bank’s perception of the repaying capacity of the farmer\n6. **Maximum Permissible Limit**: The short-term loan limit arrived for the 5th year plus the estimated long-term loan requirement will be the Maximum Permissible Limit (MPL) and treated as the Kisan Credit Card Limit.\n7. **Fixation of Sub-limits for other than Marginal Farmers:**\n\n- **Short-term** loans and term loans are governed by different interest rates. Besides, at present, short-term crop loans are covered under Interest Subvention Scheme/ Prompt Repayment Incentive scheme. Further, repayment schedules and norms are different for short-term and term loans. Hence, in order to have operational and accounting convenience, the card limit is to be bifurcated into separate sub-limits for short-term cash credit limit cum savings account and term loans.\n- **The drawing limit** for short-term cash credit should be fixed based on the cropping pattern and the amounts for crop production, repairs and maintenance of farm assets and consumption may be allowed to be drawn at the convenience of the farmer. In case the revision of the scale of finance for any year by the district-level committee exceeds the notional hike of 10% contemplated while fixing the five-year limit, a revised drawable limit may be fixed and the farmer is advised about the same. In case such revisions require the card limit itself to be enhanced (4th or 5th year), the same may be done and the farmer be so advised. For term loans, instalments may be allowed to be withdrawn based on the nature of the investment and the repayment schedule drawn as per the economic life of the proposed investments. It is to be ensured that at any point in time, the total liability should be within the drawing limit of the concerned year.\n- Wherever the card limit/liability so arrived warrants additional security, the banks may take suitable collateral as per their policy.\n\n### Eligibility\n\n**Eligibility**\n\n1. Farmers - individual/joint borrowers who are owner cultivators;\n2. Tenant farmers, oral lessees & share croppers;\n3. Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers including tenant farmers, share croppers etc\n\n### Application Process\n\nOnline\n\nOffline\n\n1. Visit the website of the bank you wish to apply for the kisan credit card scheme.\n2. From the list of options, choose the Kisan Credit Card.\n3. On clicking the option of ‘Apply’, the website will redirect you to the application page.\n4. Fill the form with the required details and click on ‘Submit’.\n5. On doing so, an application reference number will be sent. If you are eligible, the bank will get back to you for the further process within 3-4 working days.\n\n﻿\n\n### Documents Required\n\n1. Application Form.\n2. Two Passport Size Photographs.\n3. ID proof such as Driving License / Aadhar Card / Voter Identity Card / Passport.\n4. Address Proof such as Driving License, Aadhar Card.\n5. Proof of landholding duly certified by the revenue authorities.\n6. Cropping pattern (Crops grown) with acreage.\n7. Security documents for loan limit above Rs.1.60 lakhs / Rs.3.00 lakhs, as applicable.\n8. Any other document as per sanction.\n\n﻿\n\n### Frequently Asked Questions\n\nWhat is the validity period of the Kisan Credit Card?\n\nThis validity period is 5 years. The tenure you do get depends on the type of activity you plan to use the money for\n\nWhat is the age requirement in order to apply for a Kisan Credit Card ?\n\nYou should me a minimum of 18 years of age and be a maximum age of 75 years. If you are a senior citizen, then it is mandatory to have a co-borrower who is a legal heir.\n\nWhat is the interest rate applicable on the KCC ?\n\nThe interest rate will be left to the discretion of the bank. However, according to the KCC circular dated 20 April 2012, the interest rate is 7% p.a. on short-term credit with a Rs.3 lakh upper limit on the principal amount.\n\nWhat are the type of facilities available for finance under the scheme\n\nKisan Credit Card & Term loan\n\nWhat are the Security norms for financing under Kisan credit card\n\nFor limits upto Rs.1.60 lakh & limts up to Rs.3 lakh (in case of tie up), security is the hypothecation of crops. For limits above the specified norms, mortgage of land/ or third party guarantee in addition to hypothecated crops / asset\n\nWhat are benefits provided by Govt of India to improve finance under KCC\n\nThe interest subvention @2% and prompt repayment incentive benefit @3% on KCC\nloan (i.e. crop loan+ working capital loan for animal husbandry and fisheries) will be available on an overall limit of Rs. 3 lakh per annum and subject to a maximum limit of Rs. 2 lakh per farmer involved in activities only related to animal husbandry and / or fisheries.\n\n### Sources And References\n\n[Details-1](https://pib.gov.in/FactsheetDetails.aspx?Id=148600)\n\n[Details-2](https://sbi.co.in/web/agri-rural/agriculture-banking/crop-loan/kisan-credit-card)\n\n[Notification](https://rbidocs.rbi.org.in/rdocs/notification/PDFs/04MCKCC030720171E79A08735884C429CF26F5414AB36D9.PDF)\n\n"
+  },
+  {
+    "id": "pmfby",
+    "category": "farmers",
+    "name": {
+      "en": "PM Fasal Bima Yojana (Crop Insurance)",
+      "ta": "பிரதமர் பயிர்க் காப்பீட்டுத் திட்டம்"
+    },
+    "department": {
+      "en": "Ministry of Agriculture & Farmers Welfare",
+      "ta": "வேளாண்மை மற்றும் விவசாயிகள் நல அமைச்சகம்"
+    },
+    "keywords": "crop insurance farmer bima kaapeedu payir vivasayi பயிர்க் காப்பீடு காப்பீடு விவசாயி",
+    "purpose": {
+      "en": "Insurance for crop loss due to natural calamities, pests and disease.",
+      "ta": "இயற்கைப் பேரிடர், பூச்சி, நோயால் பயிர் இழப்புக்குக் காப்பீடு."
+    },
+    "benefits": {
+      "en": [
+        "Crop-insurance application, premium calculator and policy-status tools on the official portal",
+        "Coverage and claim amounts depend on the notified crop, area, season and insurance terms"
+      ],
+      "ta": [
+        "அதிகாரப்பூர்வ தளத்தில் பயிர்க் காப்பீட்டு விண்ணப்பம், பிரீமியம் கணிப்பான், பாலிசி நிலை வசதிகள்",
+        "காப்பீடு, இழப்பீடு அறிவிக்கப்பட்ட பயிர், பகுதி, பருவம், காப்பீட்டு நிபந்தனைகளைச் சாரும்"
+      ]
+    },
+    "eligibility": {
+      "en": [
+        "Ask the agriculture office/insurer to confirm the notified crop, area and season before enrolling",
+        "Complete current eligibility and documents are not listed on the checked homepage"
+      ],
+      "ta": [
+        "பதிவுக்கு முன் அறிவிக்கப்பட்ட பயிர், பகுதி, பருவத்தை வேளாண் அலுவலகம்/காப்பீட்டு நிறுவனத்தில் உறுதி செய்யவும்",
+        "முழு தற்போதைய தகுதி, ஆவணங்கள் படிக்கப்பட்ட முகப்பில் இல்லை"
+      ]
+    },
+    "limitations": {
+      "en": [
+        "Insurance is not automatic income support; registration alone is not a claim approval",
+        "Seasonal cut-offs and loss-reporting rules must be confirmed for the specific notification"
+      ],
+      "ta": [
+        "காப்பீடு தானியங்கி வருமான ஆதரவு அல்ல; பதிவு மட்டும் இழப்பீட்டு ஒப்புதல் அல்ல",
+        "குறிப்பிட்ட அறிவிப்பின் பருவ கடைசி நாள், இழப்பு தெரிவிப்பு விதிகளை உறுதி செய்யவும்"
+      ]
+    },
+    "documents": [],
+    "documentChecklist": {
+      "en": [
+        "This official source does not publish this information. Ask the scheme department before applying."
+      ],
+      "ta": [
+        "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+      ]
+    },
+    "steps": {
+      "en": [
+        "Open PMFBY and use the language selector if needed; Tamil and English are listed on the homepage.",
+        "Select “Farmer Corner Access” / “Enroll Now”. Follow its current registration/login instructions.",
+        "Confirm the notified crop, location, season and required evidence with the agriculture office or insurer before entering insurance details.",
+        "Use the Insurance Premium Calculator to understand the premium, then review the official application before submitting and paying any authorised premium. Save the policy ID and receipt.",
+        "Use “Application Status” with the policy ID. For crop loss or grievances, use the KRPH section or official 14447 helpline; ask about the applicable reporting time limit immediately."
+      ],
+      "ta": [
+        "PMFBY தளத்தின் மொழித் தேர்வைப் பயன்படுத்தலாம்; முகப்பில் தமிழ், ஆங்கிலம் பட்டியலிடப்பட்டுள்ளன.",
+        "“Farmer Corner Access” / “Enroll Now” தேர்வு செய்து தற்போதைய பதிவு/உள்நுழைவு வழிமுறையைப் பின்பற்றவும்.",
+        "காப்பீட்டு விவரங்கள் நிரப்பும் முன் அறிவிக்கப்பட்ட பயிர், பகுதி, பருவம், ஆதாரங்களை வேளாண் அலுவலகம்/காப்பீட்டு நிறுவனத்தில் உறுதி செய்யவும்.",
+        "Insurance Premium Calculator மூலம் கட்டணத்தை அறிந்து விண்ணப்பத்தைச் சரிபார்த்துச் சமர்ப்பித்து அங்கீகரிக்கப்பட்ட பிரீமியத்தைச் செலுத்தவும். பாலிசி ID, ரசீதைச் சேமிக்கவும்.",
+        "பாலிசி ID-உடன் “Application Status” பார்க்கவும். பயிர் இழப்பு/குறைக்கு KRPH அல்லது 14447-ஐ அணுகி பொருந்தும் தெரிவிப்பு காலத்தை உடனே கேளுங்கள்."
+      ]
+    },
+    "overview": {
+      "en": "Insurance for crop loss due to natural calamities, pests and disease.",
+      "ta": "இயற்கைப் பேரிடர், பூச்சி, நோயால் பயிர் இழப்புக்குக் காப்பீடு."
+    },
+    "whoShouldApply": {
+      "en": "Ask the agriculture office/insurer to confirm the notified crop, area and season before enrolling Complete current eligibility and documents are not listed on the checked homepage",
+      "ta": "பதிவுக்கு முன் அறிவிக்கப்பட்ட பயிர், பகுதி, பருவத்தை வேளாண் அலுவலகம்/காப்பீட்டு நிறுவனத்தில் உறுதி செய்யவும் முழு தற்போதைய தகுதி, ஆவணங்கள் படிக்கப்பட்ட முகப்பில் இல்லை"
+    },
+    "online": {
+      "en": "The official homepage provides “Farmer Corner Access” and “Enroll Now”; use the current form and the notified season’s instructions. Field-level requirements have not been checked behind login.",
+      "ta": "அதிகாரப்பூர்வ முகப்பில் “Farmer Corner Access”, “Enroll Now” உள்ளன; தற்போதைய படிவம், அறிவிக்கப்பட்ட பருவ வழிமுறையைப் பயன்படுத்தவும். உள்நுழைவுக்குப் பின்னுள்ள படிவக் களங்கள் சரிபார்க்கப்படவில்லை."
+    },
+    "offline": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "applicationLanguage": {
+      "en": "Tamil and English are listed in the official homepage language selector. Availability of every logged-in form and document in Tamil has not been confirmed.",
+      "ta": "அதிகாரப்பூர்வ முகப்பின் மொழித் தேர்வில் தமிழ், ஆங்கிலம் உள்ளன. உள்நுழைந்த அனைத்துப் படிவங்கள்/ஆவணங்களும் தமிழில் உள்ளதா என்பது உறுதி செய்யப்படவில்லை."
+    },
+    "status": {
+      "en": "Select “Application Status” and use the policy ID as instructed on the official homepage. This is a policy/application check, not this app’s confirmation of a claim.",
+      "ta": "அதிகாரப்பூர்வ முகப்பின்படி “Application Status” தேர்வு செய்து பாலிசி ID பயன்படுத்தவும். இது பாலிசி/விண்ணப்பச் சரிபார்ப்பு; இச்செயலியின் இழப்பீட்டு உறுதி அல்ல."
+    },
+    "contact": {
+      "en": "Krishi Rakshak Portal & Helpline (KRPH): 14447, displayed on the verified official homepage for crop-loss reports and grievances.",
+      "ta": "பயிர் இழப்பு/குறைகளுக்கு உறுதி செய்யப்பட்ட முகப்பில் காட்டப்படும் Krishi Rakshak Portal & Helpline (KRPH): 14447."
+    },
+    "precautions": {
+      "en": "Use only the official destination. Never send OTPs, passwords, Aadhaar numbers or bank details to this assistant. Hide personal information before uploading a screenshot. No agent can guarantee approval; get receipts for authorised charges.",
+      "ta": "அதிகாரப்பூர்வ தளத்தை மட்டும் பயன்படுத்துங்கள். OTP, கடவுச்சொல், ஆதார் எண், வங்கி விவரங்களை உதவியாளருக்கு அனுப்ப வேண்டாம். படத்தை அனுப்பும் முன் தனிப்பட்ட தகவல்களை மறைக்கவும். ஒப்புதலை எந்த முகவரும் உறுதியளிக்க முடியாது; அனுமதிக்கப்பட்ட கட்டணத்துக்கு ரசீது பெறுங்கள்."
+    },
+    "financial": {
+      "en": "This official source does not publish this information. Ask the scheme department before applying.",
+      "ta": "இந்த அதிகாரப்பூர்வ ஆதாரத்தில் இவ்விவரம் இல்லை. விண்ணப்பிக்கும் முன் திட்டத் துறையிடம் கேளுங்கள்."
+    },
+    "deadline": {
+      "kind": "seasonal",
+      "text": {
+        "en": "Deadline information currently unavailable for your crop and season. Enrolment follows the relevant state/season notification; no single national closing date is confirmed here.",
+        "ta": "உங்கள் பயிர்/பருவத்தின் கடைசி நாள் விவரம் தற்போது கிடைக்கவில்லை. மாநில/பருவ அறிவிப்பின்படி பதிவு; ஒரே தேசிய கடைசி நாள் இங்கு உறுதி செய்யப்படவில்லை."
+      }
+    },
+    "verification": {
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "sourceUrl": "https://pmfby.gov.in/",
+      "sourceTitle": {
+        "en": "PMFBY – official crop-insurance portal",
+        "ta": "PMFBY – official crop-insurance portal"
+      },
+      "note": {
+        "en": "Official source read on 30 November 2026. This is a source snapshot, not continuous live verification. Rules may change.",
+        "ta": "அதிகாரப்பூர்வ ஆதாரம் 30 நவம்பர் 2026 அன்று படிக்கப்பட்டது. இது அன்றைய தகவல்; தொடர்ச்சியான நேரடி சரிபார்ப்பு அல்ல. விதிகள் மாறலாம்."
+      }
+    },
+    "url": "https://pmfby.gov.in/",
+    "sourceExcerpt": "![](https://pmfby.amnex.co.in/pmfby/public/img/whatsapp-topleft-icon.svg)WhatsApp ChatBot - **7065514447**\\|![](https://pmfby.amnex.co.in/pmfby/public/img/tollfreeIcon.svg)Krishi Rakshak Portal & Helpline (KRPH) \\- 14447\n\n[Skip to Main Content](https://pmfby.gov.in/#home-main-content) \\|\n\nText Size: : [A-](https://pmfby.gov.in/ \"-A\") [A](https://pmfby.gov.in/ \"A\") [A+](https://pmfby.gov.in/ \"+A\")\n\n\\|\n\nEnglish\n\n- [English](https://pmfby.gov.in/#)\n- [Hindi](https://pmfby.gov.in/#)\n- [Assamese](https://pmfby.gov.in/#)\n- [Bengali](https://pmfby.gov.in/#)\n- [Gujarati](https://pmfby.gov.in/#)\n- [Kannada](https://pmfby.gov.in/#)\n- [Malayalam](https://pmfby.gov.in/#)\n- [Marathi](https://pmfby.gov.in/#)\n- [Odia](https://pmfby.gov.in/#)\n- [Punjabi](https://pmfby.gov.in/#)\n- [Tamil](https://pmfby.gov.in/#)\n- [Telugu](https://pmfby.gov.in/#)\n\nSlider/Carousel Start\n\n- Are you a farmer & want to apply for Crop Insurance ? Then Click Below !\n[![](https://pmfby.amnex.co.in/pmfby/public/newHome/farmer-corner-card-icon2.svg)**Farmer Corner Access** \\\\\nApply for Crop Insurance by yourself](https://pmfby.gov.in/# \"Farmer Corner Access\") [Enroll Now](https://pmfby.gov.in/# \"Enroll Now\")\n- Do you want to know insurance premium before Crop Insurance? Then Click Below!\n[![](https://pmfby.amnex.co.in/pmfby/public/newHome/premium-calculator-card-icon.svg)**Insurance Premium Calculator** \\\\\nKnow your insurance premium before](https://pmfby.gov.in/ \"Insurance Premium Calculator\") [Calculate Now](https://pmfby.gov.in/ \"Calculate Now\")\n- Want to check your policy status? Use your policy ID to check status.\n[![](https://pmfby.amnex.co.in/pmfby/public/newHome/application-status-card-icon2.svg)**Application Status** \\\\\nKnow your application status on every step](https://pmfby.gov.in/ \"Application Status\") [Check Now](https://pmfby.gov.in/ \"Check Now\")\n- Raise Queries, tell us about your Grievances & Report loss of Crop. Call us at 14447\n[![](https://pmfby.amnex.co.in/pmfby/public/newHome/krph-card-icon.svg)**Krishi Rakshak Portal & Helpline (KRPH)** \\\\\nTell us about your Grievances & Report loss of Crop.](https://pmfby.gov.in/krph/ \"Krishi Rakshak Portal & Helpline (KRPH)\") [Explore Now](https://pmfby.gov.in/krph/)\n- Your Gateway to Smarter Farming & Insurance Learning\n[![](https://pmfby.amnex.co.in/pmfby/public/newHome/lms-card-icon.svg)**Learning Management System (LMS)** \\\\\nYour Gateway to Smarter Farming & Insurance Learning](https://pmfby.gov.in/lms/ \"Learning Management System (LMS)\") [Explore Now](https://pmfby.gov.in/lms/)\n- For monitoring, estimating, and optimizing crop yield efficiently.\n[![](https://pmfby.amnex.co.in/pmfby/public/newHome/yestech-card-icon.svg)**YESTECH - Live crop observations & photographs** \\\\\nYield Estimation System based on Technology](https://pmfby.gov.in/yestech/ \"YESTECH - Live crop observations & photographs\") [Explore Now](https://pmfby.gov.in/yestech/)\n\n_pause_\n\n## Quick Scan for Multiple PMFBY Applications\n\nAccess the complete suite of digital tools designed to simplify crop insurance field operations, monitoring, and grievance management.\n\n![](https://pmfby.amnex.co.in/pmfby/public/img/farmer-app-icon.svg)\n\n### Farmer App\n\nApply & manage insurance\n\nClick to scan app\n\n![](https://pmfby.amnex.co.in/pmfby/public/img/whatsapp-chatbot-icon.svg)\n\n### WhatsappChatbot\n\nInstant Support on WhatsApp\n\nClick to scan app\n\n![](https://pmfby.amnex.co.in/pmfby/public/img/aide-scan-icon.svg)\n\n### AIDE App\n\nIntegrated Digital Ecosystem\n\nClick to scan app\n\n![](https://pmfby.amnex.co.in/pmfby/public/img/cce-scan-icon.svg)\n\n### CCE App\n\nCrop Cutting Experiments\n\nClick to scan app\n\n![](https://pmfby.amnex.co.in/pmfby/public/img/clap-scan-icon.svg)\n\n### CLAP App\n\nCrop Loss Assessment Platform\n\nClick to scan app\n\n![](https://pmfby.amnex.co.in/pmfby/public/img/winds-app-icon.svg)\n\n### WINDS App\n\nWeather Information Network\n\nClick to scan app\n\n### What's New?\n\nStay updated\n\n- _keyboard\\_arrow\\_right_ [2023 Operational Guidelines of Pradhan Mantri Fasal Bima Yojana - (PMFBY)](https://pmfby.amnex.co.in/pmfby/pdf/operational_guidelines_pmfby.pdf \"2023 Operational Guidelines of Pradhan Mantri Fasal Bima Yojana - (PMFBY)\")\n- _keyboard\\_arrow\\_right_ [Studies](https://pmfby.gov.in/compendium-files \"Studies\")\n- _keyboard\\_arrow\\_right_ [REVAMPED OPERATIONAL GUIDELINES](https://pmfby.gov.in/pdf/Revamped%20Operational%20Guidelines_17th%20August%202020.pdf \"REVAMPED OPERATIONAL GUIDELINES\")\n- _keyboard\\_arrow\\_right_ [New Crop Calendar](https://pmfby.gov.in/pdf/New_Crop_Calendar_20.09.18.pdf \"New Crop Calendar\")\n\n#### Your Feedback Matters\n\nEvery suggestion helps us grow.\n\n[Go to Feedback Form](https://pmfby.gov.in/feedback \"Go to Feedback Form\")\n\n![Feedback](https://pmfby.amnex.co.in/pmfby/public/newHome/feedback-icon.svg)\n\n### Other Links\n\nQuick access to important resources and services.\n\n[![](https://pmfby.amnex.co.in/pmfby/public/img/tutorial-icon-otherlinks.svg)\\\\\nTutorials](https://pmfby.gov.in/tutorials \"Tutorials\") [![](https://pmfby.amnex.co.in/pmfby/public/img/circular-icon-otherlinks.svg)\\\\\nCirculars](https://pmfby.gov.in/circulars \"Circulars\") [![](https://pmfby.amnex.co.in/pmfby/public/img/broker-directory-icon-otherlinks.svg)\\\\\nInsurance Company & Broker Directory](https://pmfby.gov.in/insuranceCompanyDirectory \"Insurance Company & Broker Directory\") [![](https://pmfby.amnex.co.in/pmfby/public/img/bank-directory-otherlinks.svg)\\\\\nBank Branch Directory](https://pmfby.gov.in/bankBranchDirectory \"Bank Branch Directory\") [![](https://pmfby.amnex.co.in/pmfby/public/newHome/graphical-dashboard-icon.svg)\\\\\nGraphical Dashboard](https://pmfby.gov.in/adminStatistics/graphicalDashboard \"Graphical Dashboard\")\n\nHello, I am Bharati, your AI agriculture assistant. [![Bharat Vistaar](https://pmfby.amnex.co.in/pmfby/public/newHome/bv-mobile-view.png)](https://chat-vistaar.da.gov.in/chat)\n\nHello, I am your Krishi Rakshak. How may i help you? [![Hello, I am your Krishi Rakshak. How may i help you?](https://pmfby.amnex.co.in/pmfby/public/img/voicebot-mascot-3.svg)](https://pmfby.gov.in/webaibot/)"
+  }
+]

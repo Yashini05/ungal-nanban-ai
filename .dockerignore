@@ -1,0 +1,15 @@
+
+node_modules
+.output
+.wrangler
+.git
+.env
+.env.*
+!.env.example
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+venv
+dist
+coverage
